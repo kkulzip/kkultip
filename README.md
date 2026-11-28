@@ -1,5 +1,30 @@
-생활꿀템zip — 만원대 생활꿀템 링크 모음
+# 생활꿀템zip — 만원대 생활꿀템 링크 모음
 
-인스타그램 @kkultip_lifetip 프로필 링크용 사이트.
+인스타그램 `kkultip_lifetip` · 유튜브 `@lifetip_zip` 프로필/설명 링크용 사이트.
 
-https://sseon7250.github.io/kkultip/
+- 공개 주소: **https://sseon7250.github.io/kkultip/**
+- 저장소: https://github.com/sseon7250/kkultip (public)
+- 원본 파일: `downloads/kkultip-site/index.html` (이 폴더의 index.html과 동일)
+
+## 배포 방식
+- GitHub Pages가 **`gh-pages` 브랜치 루트**를 배포합니다(2026-11-28, public 저장소에 gh-pages 브랜치를 처음 올리면 Pages가 자동 생성됨).
+- Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
+- 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
+
+## 수록 상품 (6종, 2026-11-28 가격 기준)
+| 편 | 순위 | 상품 | 가격 | 쿠팡 링크 |
+|---|---|---|---|---|
+| 2편 | 1위 | 더자리 마이블랭킷 극세사 담요 | 10,900원 (정가 14,900) | https://link.coupang.com/a/i2yc2SUmtM |
+| 2편 | 2위 | 아필코 욕실 화장실 규조토발매트 | 6,810원 (정가 13,300) | https://link.coupang.com/a/i2yeTZXd1w |
+| 2편 | 3위 | 샤바스 데일리 버블 광 수세미 8개입 | 7,720원 (정가 9,200) | https://link.coupang.com/a/i2yguu42to |
+| 1편 | 1위 | 히즈엔 무선 동작 감지 센서등 LED 조명 | 8,700원 | https://link.coupang.com/a/i0LwueMmzY |
+| 1편 | 2위 | 쥬롬 마그네틱 선정리 홀더 6개 | 6,300원 | https://link.coupang.com/a/i0LmKnakeq |
+| 1편 | 3위 | 필립스 보풀제거기 GC-026 | 12,900원 (정가 25,000) | https://link.coupang.com/a/i0Lai3Dxtc |
+
+## 다음에 상품을 추가할 때
+- `index.html`의 해당 `<section>` 안 `.cards`에 `<article class="card" data-title="상품명 검색어">`를 복사해 추가하면 검색·필터가 자동으로 잡힙니다.
+- 카드마다 편수 배지(`tag ep2`/`tag ep1`), 순위(`tag rank`), 상품명, 한 줄 이유, 가격, `a.buy` 링크(target="_blank" rel="noopener")를 채웁니다.
+- 하단 파트너스 대가성 문구는 지우지 마세요(쿠팡파트너스 필수).
+
+## 인스타 프로필 링크
+- 인스타 웹에서는 웹사이트 칸이 비활성("링크 수정은 모바일에서만 가능합니다"). **인스타 앱 → 프로필 편집 → 웹사이트**에 위 주소를 넣어야 합니다.
