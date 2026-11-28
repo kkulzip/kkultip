@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>생활꿀템zip · 만원대 생활꿀템 모음</title>
+<meta name="description" content="생활꿀템zip이 직접 골라 써본 만원대 생활꿀템 링크 모음. 릴스·쇼츠에 나온 상품을 한 번에 확인하고 쿠팡에서 바로 구매하세요.">
+<meta name="theme-color" content="#FFF6EE">
+<meta property="og:type" content="website">
+<meta property="og:title" content="생활꿀템zip · 만원대 생활꿀템 모음">
+<meta property="og:description" content="릴스·쇼츠에 나온 생활꿀템을 편수별로 한 번에. 쿠팡에서 바로 보기.">
+<meta property="og:url" content="https://sseon7250.github.io/kkultip/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FFF6EE'/%3E%3Ctext x='50%25' y='54%25' font-size='38' text-anchor='middle' dominant-baseline='middle'%3E%F0%9F%93%A6%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --cream:#FFF6EE;
+    --card:#FFFFFF;
+    --ink:#3B2B22;
+    --ink-soft:#7A6455;
+    --line:#F0E1D3;
+    --coral:#FF6A45;
+    --coral-deep:#E8522D;
+    --butter:#FFE1A8;
+    --mint:#D8F0E3;
+    --shadow:0 6px 20px rgba(116,79,52,.09);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans KR",sans-serif;
+    line-height:1.5;
+    letter-spacing:-.01em;
+    word-break:keep-all;
+  }
+  .wrap{max-width:480px;margin:0 auto;padding:0 16px 40px}
+
+  /* header */
+  header{padding:26px 0 18px;text-align:center}
+  .logo{font-size:26px;font-weight:900;letter-spacing:-.03em;margin:0}
+  .logo span{color:var(--coral-deep)}
+  .tagline{margin:8px 0 0;font-size:13.5px;color:var(--ink-soft);line-height:1.55}
+  .socials{display:flex;gap:8px;justify-content:center;margin-top:16px}
+  .social{
+    display:inline-flex;align-items:center;gap:6px;
+    min-height:44px;padding:0 16px;border-radius:999px;
+    background:#fff;border:1px solid var(--line);
+    color:var(--ink);text-decoration:none;font-size:13.5px;font-weight:700;
+    box-shadow:0 2px 8px rgba(116,79,52,.06);
+  }
+  .social:active{transform:scale(.98)}
+  .social.yt{border-color:#FFD3D3;background:#FFF6F6}
+  .social.ig{border-color:#FBD3E6;background:#FFF4FA}
+
+  /* search + filter */
+  .controls{position:sticky;top:0;z-index:20;background:var(--cream);padding:10px 0 8px;margin:0 -16px;padding-left:16px;padding-right:16px;box-shadow:0 8px 12px -10px rgba(116,79,52,.25)}
+  .search{position:relative}
+  .search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:17px;height:17px;stroke:#B39C8C;fill:none;stroke-width:2}
+  #q{
+    width:100%;height:48px;border-radius:14px;border:1px solid var(--line);
+    background:#fff;padding:0 40px 0 40px;font-size:15px;color:var(--ink);
+    font-family:inherit;box-shadow:var(--shadow);outline:none;
+  }
+  #q::placeholder{color:#B8A495}
+  #q:focus{border-color:var(--coral);box-shadow:0 0 0 3px rgba(255,106,69,.12)}
+  #clear{
+    position:absolute;right:8px;top:50%;transform:translateY(-50%);
+    width:32px;height:32px;border:0;border-radius:50%;background:#F6EAE0;color:#8B7263;
+    font-size:15px;line-height:1;cursor:pointer;display:none;
+  }
+  .chips{display:flex;gap:7px;margin-top:10px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{
+    flex:0 0 auto;min-height:38px;padding:0 15px;border-radius:999px;
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    font-size:13.5px;font-weight:700;font-family:inherit;cursor:pointer;
+  }
+  .chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+  /* sections */
+  section{margin-top:26px}
+  .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:12px}
+  .sec-title{display:flex;align-items:center;gap:8px;font-size:17px;font-weight:900;margin:0;letter-spacing:-.02em}
+  .ep-badge{
+    display:inline-flex;align-items:center;height:24px;padding:0 9px;border-radius:7px;
+    background:var(--coral);color:#fff;font-size:12px;font-weight:800;letter-spacing:0
+  }
+  .ep-badge.b1{background:#8C6BE8}
+  .sec-sub{margin:4px 0 0;font-size:12.5px;color:var(--ink-soft)}
+  .video-links{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+  .video-links a{
+    display:inline-flex;align-items:center;gap:5px;min-height:34px;padding:0 11px;
+    border-radius:9px;background:#fff;border:1px solid var(--line);
+    color:var(--ink-soft);font-size:12px;font-weight:700;text-decoration:none
+  }
+
+  /* cards */
+  .cards{display:grid;gap:12px;margin-top:14px}
+  .card{
+    position:relative;background:var(--card);border-radius:20px;
+    padding:16px 16px 14px;box-shadow:var(--shadow);border:1px solid rgba(240,225,211,.9);
+  }
+  .card-top{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:9px}
+  .tag{
+    display:inline-flex;align-items:center;height:24px;padding:0 9px;border-radius:7px;
+    font-size:11.5px;font-weight:800;background:#F4EDE6;color:#8B7263
+  }
+  .tag.ep2{background:#FFE7DF;color:var(--coral-deep)}
+  .tag.ep1{background:#EEE7FB;color:#6E4CD6}
+  .tag.rank{background:var(--butter);color:#8A5B00}
+  .p-name{margin:0 0 6px;font-size:15.5px;font-weight:800;line-height:1.4;letter-spacing:-.02em}
+  .p-reason{margin:0;font-size:13px;color:var(--ink-soft);line-height:1.55}
+  .p-price{
+    display:flex;align-items:baseline;gap:6px;margin:11px 0 12px;
+  }
+  .p-price b{font-size:20px;font-weight:900;letter-spacing:-.03em;color:var(--ink)}
+  .p-price .won{font-size:14px;font-weight:800;color:var(--ink)}
+  .p-price .note{font-size:11.5px;color:#B29C8C}
+  .buy{
+    display:flex;align-items:center;justify-content:center;gap:6px;
+    width:100%;min-height:50px;border-radius:14px;
+    background:linear-gradient(180deg,#FF7B57,var(--coral));color:#fff;
+    font-size:15px;font-weight:800;text-decoration:none;letter-spacing:-.01em;
+    box-shadow:0 5px 14px rgba(232,82,45,.28);
+  }
+  .buy:active{transform:translateY(1px);box-shadow:0 3px 9px rgba(232,82,45,.24)}
+  .buy .arrow{font-size:15px}
+
+  .empty{
+    display:none;text-align:center;padding:44px 12px;color:var(--ink-soft);font-size:14px;
+    background:#fff;border-radius:18px;border:1px dashed var(--line);margin-top:16px
+  }
+  .empty b{display:block;font-size:15px;color:var(--ink);margin-bottom:6px}
+
+  /* footer */
+  footer{margin-top:34px;padding-top:20px;border-top:1px solid var(--line);text-align:center}
+  .disclosure{
+    font-size:11.5px;line-height:1.7;color:#8B7263;background:#fff;
+    border-radius:14px;padding:13px 14px;border:1px solid var(--line);text-align:left
+  }
+  .foot-links{display:flex;gap:14px;justify-content:center;margin-top:16px;flex-wrap:wrap}
+  .foot-links a{color:var(--ink-soft);font-size:12.5px;font-weight:700;text-decoration:none}
+  .copy{margin:14px 0 0;font-size:11px;color:#B29C8C}
+
+  @media (prefers-reduced-motion:no-preference){
+    .card{transition:transform .15s ease}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1 class="logo">생활꿀템<span>zip</span> 📦</h1>
+    <p class="tagline">매일 쓰기 좋은 만원대 생활꿀템만 모았어요<br>영상에 나온 그 상품, 여기서 바로 확인하세요</p>
+    <div class="socials">
+      <a class="social yt" href="https://www.youtube.com/@lifetip_zip" target="_blank" rel="noopener">▶ 유튜브</a>
+      <a class="social ig" href="https://www.instagram.com/kkultip_lifetip/" target="_blank" rel="noopener">◎ 인스타그램</a>
+    </div>
+  </header>
+
+  <div class="controls">
+    <div class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+      <input id="q" type="search" inputmode="search" enterkeyhint="search"
+             placeholder="상품 이름으로 검색 (예: 담요, 수세미)" aria-label="상품 이름 검색" autocomplete="off">
+      <button id="clear" type="button" aria-label="검색어 지우기">✕</button>
+    </div>
+    <div class="chips" role="group" aria-label="편수 필터">
+      <button class="chip" type="button" data-filter="all" aria-pressed="true">전체 6</button>
+      <button class="chip" type="button" data-filter="2" aria-pressed="false">2편 · 최신</button>
+      <button class="chip" type="button" data-filter="1" aria-pressed="false">1편</button>
+    </div>
+  </div>
+
+  <section data-ep="2">
+    <div class="sec-head">
+      <div>
+        <h2 class="sec-title"><span class="ep-badge">2편</span> 집안 곳곳 만 원 꿀템</h2>
+        <p class="sec-sub">2026.11.28 · 3종 합계 25,430원</p>
+      </div>
+    </div>
+    <div class="video-links">
+      <a href="https://youtube.com/shorts/XGsopWdzYcw" target="_blank" rel="noopener">▶ 유튜브 쇼츠</a>
+      <a href="https://www.instagram.com/kkultip_lifetip/reel/DgRjlohSkse/" target="_blank" rel="noopener">◎ 인스타 릴스</a>
+    </div>
+    <div class="cards">
+
+      <article class="card" data-title="더자리 마이블랭킷 극세사 담요 blanket">
+        <div class="card-top"><span class="tag ep2">2편</span><span class="tag rank">1위</span><span class="tag">겨울</span></div>
+        <h3 class="p-name">더자리 마이블랭킷 극세사 담요</h3>
+        <p class="p-reason">겨울엔 이거 하나. 소파에 두고 매일 덮어도 세탁기 OK</p>
+        <div class="p-price"><b>10,900</b><span class="won">원</span><span class="note">정가 14,900원 · 26% 할인</span></div>
+        <a class="buy" href="https://link.coupang.com/a/i2yc2SUmtM" target="_blank" rel="noopener">쿠팡에서 보기 <span class="arrow">→</span></a>
+      </article>
+
+      <article class="card" data-title="아필코 욕실 화장실 규조토발매트 mat">
+        <div class="card-top"><span class="tag ep2">2편</span><span class="tag rank">2위</span><span class="tag">욕실</span></div>
+        <h3 class="p-name">아필코 욕실 화장실 규조토발매트</h3>
+        <p class="p-reason">발에 묻은 물기, 서 있기만 해도 순식간에 흡수</p>
+        <div class="p-price"><b>6,810</b><span class="won">원</span><span class="note">정가 13,300원 · 48% 할인</span></div>
+        <a class="buy" href="https://link.coupang.com/a/i2yeTZXd1w" target="_blank" rel="noopener">쿠팡에서 보기 <span class="arrow">→</span></a>
+      </article>
+
+      <article class="card" data-title="샤바스 데일리 버블 광 수세미 8개입 주방">
+        <div class="card-top"><span class="tag ep2">2편</span><span class="tag rank">3위</span><span class="tag">주방</span></div>
+        <h3 class="p-name">샤바스 데일리 버블 광 수세미 8개입</h3>
+        <p class="p-reason">국산이라 냄새 덜하고 기름때도 싹</p>
+        <div class="p-price"><b>7,720</b><span class="won">원</span><span class="note">정가 9,200원 · 16% 할인</span></div>
+        <a class="buy" href="https://link.coupang.com/a/i2yguu42to" target="_blank" rel="noopener">쿠팡에서 보기 <span class="arrow">→</span></a>
+      </article>
+
+    </div>
+  </section>
+
+  <section data-ep="1">
+    <div class="sec-head">
+      <div>
+        <h2 class="sec-title"><span class="ep-badge b1">1편</span> 만원 한 장 자취 꿀템</h2>
+        <p class="sec-sub">2026.11.27 · 3종 합계 27,900원</p>
+      </div>
+    </div>
+    <div class="video-links">
+      <a href="https://youtube.com/shorts/VvNlDuIH2lE" target="_blank" rel="noopener">▶ 유튜브 쇼츠</a>
+      <a href="https://www.instagram.com/p/DgOuoy1hB33/" target="_blank" rel="noopener">◎ 인스타 릴스</a>
+    </div>
+    <div class="cards">
+
+      <article class="card" data-title="히즈엔 센서 무드등 조명 mood light">
+        <div class="card-top"><span class="tag ep1">1편</span><span class="tag rank">1위</span><span class="tag">조명</span></div>
+        <h3 class="p-name">히즈엔 무선 동작 감지 센서등 LED 조명</h3>
+        <p class="p-reason">어두워지면 알아서 켜지는 감성 조명</p>
+        <div class="p-price"><b>8,700</b><span class="won">원</span><span class="note">웜옐로우 · 후기 7,800개+</span></div>
+        <a class="buy" href="https://link.coupang.com/a/i0LwueMmzY" target="_blank" rel="noopener">쿠팡에서 보기 <span class="arrow">→</span></a>
+      </article>
+
+      <article class="card" data-title="쥬롬 마그네틱 선정리 홀더 케이블 정리">
+        <div class="card-top"><span class="tag ep1">1편</span><span class="tag rank">2위</span><span class="tag">정리</span></div>
+        <h3 class="p-name">쥬롬 마그네틱 선정리 홀더 6개</h3>
+        <p class="p-reason">엉킨 충전선, 이거 하나면 정리 끝</p>
+        <div class="p-price"><b>6,300</b><span class="won">원</span><span class="note">6개입 · 개당 1,050원</span></div>
+        <a class="buy" href="https://link.coupang.com/a/i0LmKnakeq" target="_blank" rel="noopener">쿠팡에서 보기 <span class="arrow">→</span></a>
+      </article>
+
+      <article class="card" data-title="필립스 보풀제거기 GC-026 니트">
+        <div class="card-top"><span class="tag ep1">1편</span><span class="tag rank">3위</span><span class="tag">생활</span></div>
+        <h3 class="p-name">필립스 보풀제거기 GC-026</h3>
+        <p class="p-reason">니트 보풀, 3초면 새 옷처럼</p>
+        <div class="p-price"><b>12,900</b><span class="won">원</span><span class="note">정가 25,000원 · 48% 할인</span></div>
+        <a class="buy" href="https://link.coupang.com/a/i0Lai3Dxtc" target="_blank" rel="noopener">쿠팡에서 보기 <span class="arrow">→</span></a>
+      </article>
+
+    </div>
+  </section>
+
+  <div class="empty" id="empty">
+    <b>찾는 상품이 없어요</b>
+    다른 단어로 검색해 보세요. (예: 담요, 수세미, 무드등)
+  </div>
+
+  <footer>
+    <p class="disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br>
+    상품 가격·할인율은 2026년 11월 28일 기준이며, 쿠팡 사정에 따라 달라질 수 있습니다.</p>
+    <div class="foot-links">
+      <a href="https://www.youtube.com/@lifetip_zip" target="_blank" rel="noopener">유튜브 @lifetip_zip</a>
+      <a href="https://www.instagram.com/kkultip_lifetip/" target="_blank" rel="noopener">인스타 @kkultip_lifetip</a>
+    </div>
+    <p class="copy">© 2026 생활꿀템zip</p>
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  var q = document.getElementById('q');
+  var clearBtn = document.getElementById('clear');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var sections = Array.prototype.slice.call(document.querySelectorAll('section[data-ep]'));
+  var empty = document.getElementById('empty');
+  var filter = 'all';
+
+  function norm(s){ return (s||'').toLowerCase().replace(/\s+/g,''); }
+
+  function apply(){
+    var term = norm(q.value);
+    var shown = 0;
+    sections.forEach(function(sec){
+      var ep = sec.getAttribute('data-ep');
+      var epOk = (filter === 'all' || filter === ep);
+      var cards = Array.prototype.slice.call(sec.querySelectorAll('.card'));
+      var visible = 0;
+      cards.forEach(function(c){
+        var hitTerm = !term || norm(c.getAttribute('data-title')).indexOf(term) !== -1
+                     || norm(c.textContent).indexOf(term) !== -1;
+        var show = epOk && hitTerm;
+        c.style.display = show ? '' : 'none';
+        if (show) visible++;
+      });
+      sec.style.display = (epOk && visible > 0) ? '' : 'none';
+      shown += visible;
+    });
+    empty.style.display = shown === 0 ? 'block' : 'none';
+    clearBtn.style.display = q.value ? 'block' : 'none';
+  }
+
+  q.addEventListener('input', apply);
+  q.addEventListener('search', apply);
+  clearBtn.addEventListener('click', function(){ q.value=''; q.focus(); apply(); });
+  chips.forEach(function(ch){
+    ch.addEventListener('click', function(){
+      filter = ch.getAttribute('data-filter');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', String(c === ch)); });
+      apply();
+    });
+  });
+  apply();
+})();
+</script>
+</body>
+</html>
