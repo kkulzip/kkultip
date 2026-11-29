@@ -2,8 +2,8 @@
 
 인스타그램 `kkultip_lifetip` · 유튜브 `@lifetip_zip` 프로필/설명 링크용 사이트.
 
-- 공개 주소: **https://sseon7250.github.io/kkultip/**
-- 저장소: https://github.com/sseon7250/kkultip (public)
+- 공개 주소: **https://kkulzip.github.io/kkultip/**
+- 저장소: https://github.com/kkulzip/kkultip (public) — 2026-11-29 확인, origin도 kkulzip/kkultip
 - 원본 파일: `downloads/kkultip-site/index.html` (이 폴더의 index.html과 동일)
 
 ## 배포 방식
@@ -11,9 +11,12 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (6종, 2026-11-28 가격 기준)
+## 수록 상품 (9종, 2026-11-29 가격 기준)
 | 편 | 순위 | 상품 | 가격 | 쿠팡 링크 |
 |---|---|---|---|---|
+| 3편 | 1위 | 베이스알파에센셜 프리미엄 방한 거실화 (2개) | 9,480원 (정가 13,200) | https://link.coupang.com/a/i34I1A2LgO |
+| 3편 | 2위 | 코멧 국내생산 사계절 우레탄 문풍지 3M, 5개 | 6,010원 (정가 6,600) | https://link.coupang.com/a/i34KVLACPc |
+| 3편 | 3위 | 홈플래닛 무드 라이팅 USB 미니 가습기 600ml | 8,490원 (정가 15,000) | https://link.coupang.com/a/i34MDgG2dU |---|
 | 2편 | 1위 | 더자리 마이블랭킷 극세사 담요 | 10,900원 (정가 14,900) | https://link.coupang.com/a/i2yc2SUmtM |
 | 2편 | 2위 | 아필코 욕실 화장실 규조토발매트 | 6,810원 (정가 13,300) | https://link.coupang.com/a/i2yeTZXd1w |
 | 2편 | 3위 | 샤바스 데일리 버블 광 수세미 8개입 | 7,720원 (정가 9,200) | https://link.coupang.com/a/i2yguu42to |
