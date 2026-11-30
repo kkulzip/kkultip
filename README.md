@@ -11,9 +11,12 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (12종, 2026-11-29 가격 기준)
+## 수록 상품 (15종, 2026-11-30 가격 기준)
 | 편 | 순위 | 상품 | 가격 | 쿠팡 링크 |
 |---|---|---|---|---|
+| 5편 | 1위 | 코멧 홈 벨벳 논슬립 옷걸이, 그레이, 30개 | 9,350원 (정가 16,920) | https://link.coupang.com/a/i5JAG4J7ts |
+| 5편 | 2위 | 코멧 홈 프리미엄 속옷 정리함 4종(6칸+7칸+12칸+24칸) | 9,010원 (정가 12,990) | https://link.coupang.com/a/i5JBucvooS |
+| 5편 | 3위 | 코멧 홈 메쉬 옷정리함 L size 2p + M size 2p | 7,700원 (정가 16,500) | https://link.coupang.com/a/i5JChN3aJU |
 | 4편 | 1위 | 코멧 홈 길이조절 접시 정리대, 화이트 | 5,790원 | https://link.coupang.com/a/i4AOQSdWW4 |
 | 4편 | 2위 | 코멧 확장형 씽크인 주방 선반, 화이트 | 7,650원 (정가 15,000) | https://link.coupang.com/a/i4AP5Ac8fQ |
 | 4편 | 3위 | 디심플 주방 씽크대 하부장 슬라이딩 후라이팬 정리대 | 4,990원 (정가 20,000) | https://link.coupang.com/a/i4AQZ4U8qa |
