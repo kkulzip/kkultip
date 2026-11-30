@@ -11,9 +11,10 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (18종, 2026-11-30 가격 기준)
+## 수록 상품 (19종, 2026-11-30 가격 기준)
 | 편 | 순위 | 상품 | 가격 | 쿠팡 링크 |
 |---|---|---|---|---|
+| 7편 | 1위 | SHILONG 무선 송풍기 21V 대포 충전식 대형 송풍기 낙엽 청소 배터리 2개, 1세트 | 65,900원 (정가 129,800) | https://link.coupang.com/a/i6pdlc6eOq |
 | 6편 | 1위 | 코멧 스프레이 밀대걸레 + 극세사 패드 5개 + 다용도 클리너 1개 | 9,820원 (정가 32,000) | https://link.coupang.com/a/i6fMZwWUCa |
 | 6편 | 2위 | 홈스타 핑크파워 욕실 찌든때 클리너, 750ml, 1개 | 6,250원 (정가 10,900) | https://link.coupang.com/a/i6fOHdpRrE |
 | 6편 | 3위 | 모디케이 일회용 창틀틈새 청소브러시 본품5+리필10개, 5개, 민트 | 5,290원 (정가 6,400) | https://link.coupang.com/a/i6fPVqZiFw |
