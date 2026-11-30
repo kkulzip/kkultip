@@ -11,9 +11,12 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (15종, 2026-11-30 가격 기준)
+## 수록 상품 (18종, 2026-11-30 가격 기준)
 | 편 | 순위 | 상품 | 가격 | 쿠팡 링크 |
 |---|---|---|---|---|
+| 6편 | 1위 | 코멧 스프레이 밀대걸레 + 극세사 패드 5개 + 다용도 클리너 1개 | 9,820원 (정가 32,000) | https://link.coupang.com/a/i6fMZwWUCa |
+| 6편 | 2위 | 홈스타 핑크파워 욕실 찌든때 클리너, 750ml, 1개 | 6,250원 (정가 10,900) | https://link.coupang.com/a/i6fOHdpRrE |
+| 6편 | 3위 | 모디케이 일회용 창틀틈새 청소브러시 본품5+리필10개, 5개, 민트 | 5,290원 (정가 6,400) | https://link.coupang.com/a/i6fPVqZiFw |
 | 5편 | 1위 | 코멧 홈 벨벳 논슬립 옷걸이, 그레이, 30개 | 9,350원 (정가 16,920) | https://link.coupang.com/a/i5JAG4J7ts |
 | 5편 | 2위 | 코멧 홈 프리미엄 속옷 정리함 4종(6칸+7칸+12칸+24칸) | 9,010원 (정가 12,990) | https://link.coupang.com/a/i5JBucvooS |
 | 5편 | 3위 | 코멧 홈 메쉬 옷정리함 L size 2p + M size 2p | 7,700원 (정가 16,500) | https://link.coupang.com/a/i5JChN3aJU |
