@@ -11,9 +11,10 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (22종, 2026-12-01 조사 기준)
+## 수록 상품 (23종, 2026-12-01 20:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 9편 | 1위 | VoltMate 무선 고압세척기 고압세차기 휴대용 세차기 6in1 다기능 4000mAh 듀얼 배터리 5m 호스 접이식 물통 등 세트 포함, 블랙, 8107 | 53,850원 (정가 198,500 · 평점 4.5/645) | https://link.coupang.com/a/i7UQXgEXRc |
 | 8편 | 1위 | 코멧 홈 메쉬 사각 세탁망 50 x 60 cm, 화이트, 4개 | 5,030원 (정가 10,900) | https://link.coupang.com/a/i7oAKsWZZ6 |
 | 8편 | 2위 | 코멧 홈 건조기 양모 울드라이어볼 6p 세트 파우치 포함, 화이트/그레이, 1세트 | 7,450원 (정가 13,000) | https://link.coupang.com/a/i7ozUUYQw0 |
 | 8편 | 3위 | 세탁기 먼지 제거 거름망 통돌이 세탁기 빨래망, 5개, 푸른 색 | 3,800원 (정가 13,800) | https://link.coupang.com/a/i7oBEJqGCi |
