@@ -4,7 +4,7 @@
 
 - 공개 주소: **https://kkulzip.github.io/kkultip/**
 - 저장소: https://github.com/kkulzip/kkultip (public) — 2026-11-29 확인, origin도 kkulzip/kkultip
-- 원본 파일: `downloads/kkultip-site/index.html` (이 폴더의 index.html과 동일)
+- 원본 파일: `downloads/kkultip-site/index.html` (2026-11-29 초기 버전) — 이후 수정본은 **이 폴더의 index.html이 최신**이므로 그대로 덮어쓰지 말 것(2026-12-01 가격 제거·카톡 배너 반영)
 
 ## 배포 방식
 - GitHub Pages가 **`gh-pages` 브랜치 루트**를 배포합니다(2026-11-28, public 저장소에 gh-pages 브랜치를 처음 올리면 Pages가 자동 생성됨).
