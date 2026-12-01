@@ -9,7 +9,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="생활꿀템zip · 만원대 생활꿀템 모음">
 <meta property="og:description" content="릴스·쇼츠에 나온 생활꿀템을 편수별로 한 번에. 쿠팡에서 바로 보기.">
-<meta property="og:url" content="https://sseon7250.github.io/kkultip/">
+<meta property="og:url" content="https://kkulzip.github.io/kkultip/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FFF6EE'/%3E%3Ctext x='50%25' y='54%25' font-size='38' text-anchor='middle' dominant-baseline='middle'%3E%F0%9F%93%A6%3C/text%3E%3C/svg%3E">
 <style>
   :root{
@@ -53,6 +53,22 @@
   .social:active{transform:scale(.98)}
   .social.yt{border-color:#FFD3D3;background:#FFF6F6}
   .social.ig{border-color:#FBD3E6;background:#FFF4FA}
+
+  /* kakao open chat banner */
+  .kakao{
+    display:flex;align-items:center;gap:11px;margin-top:16px;
+    padding:13px 14px;border-radius:16px;background:#FEE500;color:#3B2B22;
+    text-decoration:none;text-align:left;
+    box-shadow:0 6px 16px rgba(116,79,52,.14);border:1px solid #F2DA4E;
+  }
+  .kakao:active{transform:scale(.99)}
+  .kakao .ico{flex:0 0 auto;font-size:21px;line-height:1}
+  .kakao .txt{flex:1;min-width:0;font-size:12.5px;line-height:1.45;letter-spacing:-.01em;color:#5C4A12}
+  .kakao .txt b{display:block;font-size:13.5px;font-weight:900;color:#3B2B22;letter-spacing:-.02em;margin-bottom:2px}
+  .kakao .go{
+    flex:0 0 auto;font-size:11.5px;font-weight:800;padding:8px 10px;border-radius:999px;
+    background:#3B2B22;color:#FEE500;white-space:nowrap
+  }
 
   /* search + filter */
   .controls{position:sticky;top:0;z-index:20;background:var(--cream);padding:10px 0 8px;margin:0 -16px;padding-left:16px;padding-right:16px;box-shadow:0 8px 12px -10px rgba(116,79,52,.25)}
@@ -118,15 +134,9 @@
   .tag.rank{background:var(--butter);color:#8A5B00}
   .p-name{margin:0 0 6px;font-size:15.5px;font-weight:800;line-height:1.4;letter-spacing:-.02em}
   .p-reason{margin:0;font-size:13px;color:var(--ink-soft);line-height:1.55}
-  .p-price{
-    display:flex;align-items:baseline;gap:6px;margin:11px 0 12px;
-  }
-  .p-price b{font-size:20px;font-weight:900;letter-spacing:-.03em;color:var(--ink)}
-  .p-price .won{font-size:14px;font-weight:800;color:var(--ink)}
-  .p-price .note{font-size:11.5px;color:#B29C8C}
   .buy{
     display:flex;align-items:center;justify-content:center;gap:6px;
-    width:100%;min-height:50px;border-radius:14px;
+    width:100%;min-height:50px;border-radius:14px;margin-top:14px;
     background:linear-gradient(180deg,#FF7B57,var(--coral));color:#fff;
     font-size:15px;font-weight:800;text-decoration:none;letter-spacing:-.01em;
     box-shadow:0 5px 14px rgba(232,82,45,.28);
@@ -165,6 +175,11 @@
       <a class="social yt" href="https://www.youtube.com/@lifetip_zip" target="_blank" rel="noopener">▶ 유튜브</a>
       <a class="social ig" href="https://www.instagram.com/kkultip_lifetip/" target="_blank" rel="noopener">◎ 인스타그램</a>
     </div>
+    <a class="kakao" href="https://open.kakao.com/o/phj7NbZi" target="_blank" rel="noopener">
+      <span class="ico" aria-hidden="true">💬</span>
+      <span class="txt"><b>매번 사이트 들어오기 귀찮다면?</b>카톡 오픈채팅에서 핫딜 뜨면 바로 알려드려요</span>
+      <span class="go">입장하기</span>
+    </a>
   </header>
 
   <div class="controls">
@@ -191,7 +206,7 @@
     <div class="sec-head">
       <div>
         <h2 class="sec-title"><span class="ep-badge">8편</span> 빨래, 이 3개면 끝</h2>
-        <p class="sec-sub">2026.12.01 · 3종 모두 1만 원 이하 · 합계 16,280원</p>
+        <p class="sec-sub">2026.12.01 · 3종</p>
       </div>
     </div>
     <div class="video-links">
@@ -204,7 +219,6 @@
         <div class="card-top"><span class="tag ep8">8편</span><span class="tag rank">1위</span><span class="tag">옷 보호</span></div>
         <h3 class="p-name">코멧 홈 메쉬 사각 세탁망 50 x 60 cm, 화이트, 4개</h3>
         <p class="p-reason">니트·브래지어를 넣고 돌리면 늘어남 없이 세탁 끝</p>
-        <div class="p-price"><b>5,030</b><span class="won">원</span><span class="note">정가 10,900원 · 53% 할인 · 4개입</span></div>
         <a class="buy" href="https://link.coupang.com/a/i7oAKsWZZ6" target="_blank" rel="noopener">쿠팡에서 보기 <span class="arrow">→</span></a>
       </article>
 
@@ -212,7 +226,6 @@
         <div class="card-top"><span class="tag ep8">8편</span><span class="tag rank">2위</span><span class="tag">건조</span></div>
         <h3 class="p-name">코멧 홈 건조기 양모 울드라이어볼 6p 세트 파우치 포함, 화이트/그레이, 1세트</h3>
         <p class="p-reason">건조기에 넣어만 두면 정전기·뭉침이 사라져요</p>
-        <div class="p-price"><b>7,450</b><span class="won">원</span><span class="note">정가 13,000원 · 42% 할인 · 6개입</span></div>
         <a class="buy" href="https://link.coupang.com/a/i7ozUUYQw0" target="_blank" rel="noopener">쿠팡에서 보기 <span class="arrow">→</span></a>
       </article>
 
@@ -220,7 +233,6 @@
         <div class="card-top"><span class="tag ep8">8편</span><span class="tag rank">3위</span><span class="tag">관리</span></div>
         <h3 class="p-name">세탁기 먼지 제거 거름망 통돌이 세탁기 빨래망, 5개, 푸른 색</h3>
         <p class="p-reason">세탁조에 띄워두면 먼지·머리카락이 다 잡혀요</p>
-        <div class="p-price"><b>3,800</b><span class="won">원</span><span class="note">정가 13,800원 · 72% 할인 · 5개입</span></div>
         <a class="buy" href="https://link.coupang.com/a/i7oBEJqGCi" target="_blank" rel="noopener">쿠팡에서 보기 <span class="arrow">→</span></a>
       </article>
 
@@ -231,7 +243,7 @@
     <div class="sec-head">
       <div>
         <h2 class="sec-title"><span class="ep-badge">7편</span> 낙엽부터 세차까지, 하나면 끝</h2>
-        <p class="sec-sub">2026.11.30 · 65,900원 (배터리 2개 세트)</p>
+        <p class="sec-sub">2026.11.30 · 1종</p>
       </div>
     </div>
     <div class="video-links">
@@ -244,7 +256,6 @@
         <div class="card-top"><span class="tag ep7">7편</span><span class="tag rank">1위</span><span class="tag">낙엽·세차</span></div>
         <h3 class="p-name">SHILONG 무선 송풍기 21V 대포 충전식 대형 송풍기 낙엽 청소 배터리 2개, 1세트</h3>
         <p class="p-reason">낙엽·눈·먼지부터 세차 후 물기까지, 21V 바람 하나로 한 번에 날려요</p>
-        <div class="p-price"><b>65,900</b><span class="won">원</span><span class="note">정가 129,800원 · 49% 할인 · 배터리 2개 포함</span></div>
         <a class="buy" href="https://link.coupang.com/a/i6pdlc6eOq" target="_blank" rel="noopener">쿠팡에서 보기 <span class="arrow">→</span></a>
       </article>
 
@@ -255,7 +266,7 @@
     <div class="sec-head">
       <div>
         <h2 class="sec-title"><span class="ep-badge">6편</span> 청소, 이 3개면 끝</h2>
-        <p class="sec-sub">2026.11.30 · 3종 합계 21,360원</p>
+        <p class="sec-sub">2026.11.30 · 3종</p>
       </div>
     </div>
     <div class="video-links">
@@ -268,7 +279,6 @@
         <div class="card-top"><span class="tag ep6">6편</span><span class="tag rank">1위</span><span class="tag">바닥</span></div>
         <h3 class="p-name">코멧 스프레이 밀대걸레 + 극세사 패드 5개 + 다용도 클리너 1개</h3>
         <p class="p-reason">물통 없이 손잡이 레버로 물을 뿌리고 그대로 밀면 끝이에요</p>
-        <div class="p-price"><b>9,820</b><span class="won">원</span><span class="note">정가 32,000원 · 69% 할인</span></div>
         <a class="buy" href="https://link.coupang.com/a/i6fMZwWUCa" target="_blank" rel="noopener">쿠팡에서 보기 <span class="arrow">→</span></a>
       </article>
 
@@ -276,7 +286,6 @@
         <div class="card-top"><span class="tag ep6">6편</span><span class="tag rank">2위</span><span class="tag">욕실</span></div>
         <h3 class="p-name">홈스타 핑크파워 욕실 찌든때 클리너, 750ml, 1개</h3>
         <p class="p-reason">욕실 물때·찌든때에 뿌리고 잠깐 두었다 닦으면 한결 가벼워져요</p>
-        <div class="p-price"><b>6,250</b><span class="won">원</span><span class="note">정가 10,900원 · 42% 할인</span></div>
         <a class="buy" href="https://link.coupang.com/a/i6fOHdpRrE" target="_blank" rel="noopener">쿠팡에서 보기 <span class="arrow">→</span></a>
       </article>
 
@@ -284,7 +293,6 @@
         <div class="card-top"><span class="tag ep6">6편</span><span class="tag rank">3위</span><span class="tag">창틀</span></div>
         <h3 class="p-name">모디케이 일회용 창틀틈새 청소브러시 본품5+리필10개, 5개, 민트</h3>
         <p class="p-reason">창틀 틈새 먼지를 쓱쓱 긁어내고, 일회용이라 그냥 버리면 돼요</p>
-        <div class="p-price"><b>5,290</b><span class="won">원</span><span class="note">정가 6,400원 · 17% 할인</span></div>
         <a class="buy" href="https://link.coupang.com/a/i6fPVqZiFw" target="_blank" rel="noopener">쿠팡에서 보기 <span class="arrow">→</span></a>
       </article>
 
@@ -294,8 +302,8 @@
   <section data-ep="5">
     <div class="sec-head">
       <div>
-        <h2 class="sec-title"><span class="ep-badge">5편</span> 옷장 정리, 만 원 이하로 끝</h2>
-        <p class="sec-sub">2026.11.30 · 3종 합계 26,060원</p>
+        <h2 class="sec-title"><span class="ep-badge">5편</span> 옷장 정리, 이 3개면 끝</h2>
+        <p class="sec-sub">2026.11.30 · 3종</p>
       </div>
     </div>
     <div class="video-links">
@@ -308,7 +316,6 @@
         <div class="card-top"><span class="tag ep5">5편</span><span class="tag rank">1위</span><span class="tag">옷장</span></div>
         <h3 class="p-name">코멧 홈 벨벳 논슬립 옷걸이, 그레이, 30개</h3>
         <p class="p-reason">벨벳 코팅이라 옷이 미끄러지지 않고 어깨선도 안 무너져요</p>
-        <div class="p-price"><b>9,350</b><span class="won">원</span><span class="note">정가 16,920원 · 44% 할인</span></div>
         <a class="buy" href="https://link.coupang.com/a/i5JAG4J7ts" target="_blank" rel="noopener">쿠팡에서 보기 <span class="arrow">→</span></a>
       </article>
 
@@ -316,7 +323,6 @@
         <div class="card-top"><span class="tag ep5">5편</span><span class="tag rank">2위</span><span class="tag">서랍</span></div>
         <h3 class="p-name">코멧 홈 프리미엄 속옷 정리함 4종(6칸+7칸+12칸+24칸), 그레이</h3>
         <p class="p-reason">서랍에 칸만 나눠도 양말·속옷 찾는 시간이 사라져요</p>
-        <div class="p-price"><b>9,010</b><span class="won">원</span><span class="note">정가 12,990원 · 30% 할인</span></div>
         <a class="buy" href="https://link.coupang.com/a/i5JBucvooS" target="_blank" rel="noopener">쿠팡에서 보기 <span class="arrow">→</span></a>
       </article>
 
@@ -324,7 +330,6 @@
         <div class="card-top"><span class="tag ep5">5편</span><span class="tag rank">3위</span><span class="tag">수납</span></div>
         <h3 class="p-name">코멧 홈 메쉬 옷정리함 L size 2p + M size 2p</h3>
         <p class="p-reason">선반에 세워 담으면 쌓지 않아도 안이 다 보여요</p>
-        <div class="p-price"><b>7,700</b><span class="won">원</span><span class="note">정가 16,500원 · 53% 할인</span></div>
         <a class="buy" href="https://link.coupang.com/a/i5JChN3aJU" target="_blank" rel="noopener">쿠팡에서 보기 <span class="arrow">→</span></a>
       </article>
 
@@ -334,8 +339,8 @@
   <section data-ep="4">
     <div class="sec-head">
       <div>
-        <h2 class="sec-title"><span class="ep-badge">4편</span> 만 원대 주방 정리 끝</h2>
-        <p class="sec-sub">2026.11.29 · 3종 합계 18,430원</p>
+        <h2 class="sec-title"><span class="ep-badge">4편</span> 주방 정리, 이 3개면 끝</h2>
+        <p class="sec-sub">2026.11.29 · 3종</p>
       </div>
     </div>
     <div class="video-links">
@@ -348,7 +353,6 @@
         <div class="card-top"><span class="tag ep4">4편</span><span class="tag rank">1위</span><span class="tag">주방</span></div>
         <h3 class="p-name">코멧 홈 길이조절 접시 정리대, 화이트</h3>
         <p class="p-reason">접시를 세워서 수납 · 싱크대 위가 두 배로 넓어져요</p>
-        <div class="p-price"><b>5,790</b><span class="won">원</span><span class="note">길이조절 · 1만 원 이하</span></div>
         <a class="buy" href="https://link.coupang.com/a/i4AOQSdWW4" target="_blank" rel="noopener">쿠팡에서 보기 <span class="arrow">→</span></a>
       </article>
 
@@ -356,7 +360,6 @@
         <div class="card-top"><span class="tag ep4">4편</span><span class="tag rank">2위</span><span class="tag">싱크대</span></div>
         <h3 class="p-name">코멧 확장형 씽크인 주방 선반, 화이트</h3>
         <p class="p-reason">싱크대 위에 걸치기만 하면 설거지 자리가 하나 더</p>
-        <div class="p-price"><b>7,650</b><span class="won">원</span><span class="note">정가 15,000원 · 49% 할인</span></div>
         <a class="buy" href="https://link.coupang.com/a/i4AP5Ac8fQ" target="_blank" rel="noopener">쿠팡에서 보기 <span class="arrow">→</span></a>
       </article>
 
@@ -364,7 +367,6 @@
         <div class="card-top"><span class="tag ep4">4편</span><span class="tag rank">3위</span><span class="tag">수납</span></div>
         <h3 class="p-name">디심플 슬라이딩 후라이팬 정리대, 화이트</h3>
         <p class="p-reason">프라이팬을 세워 꽂으면 하부장이 깔끔하게 정리돼요</p>
-        <div class="p-price"><b>4,990</b><span class="won">원</span><span class="note">정가 20,000원 · 75% 할인</span></div>
         <a class="buy" href="https://link.coupang.com/a/i4AQZ4U8qa" target="_blank" rel="noopener">쿠팡에서 보기 <span class="arrow">→</span></a>
       </article>
 
@@ -374,8 +376,8 @@
   <section data-ep="3">
     <div class="sec-head">
       <div>
-        <h2 class="sec-title"><span class="ep-badge">3편</span> 2만원대로 겨울 집 준비</h2>
-        <p class="sec-sub">2026.11.29 · 3종 합계 23,980원</p>
+        <h2 class="sec-title"><span class="ep-badge">3편</span> 겨울 집 준비, 이 3개면 끝</h2>
+        <p class="sec-sub">2026.11.29 · 3종</p>
       </div>
     </div>
     <div class="video-links">
@@ -388,7 +390,6 @@
         <div class="card-top"><span class="tag ep3">3편</span><span class="tag rank">1위</span><span class="tag">겨울</span></div>
         <h3 class="p-name">베이스알파에센셜 프리미엄 방한 거실화 (2개)</h3>
         <p class="p-reason">차가운 바닥, 이거 신으면 발부터 따뜻해져요</p>
-        <div class="p-price"><b>9,480</b><span class="won">원</span><span class="note">정가 13,200원 · 28% 할인</span></div>
         <a class="buy" href="https://link.coupang.com/a/i34I1A2LgO" target="_blank" rel="noopener">쿠팡에서 보기 <span class="arrow">→</span></a>
       </article>
 
@@ -396,7 +397,6 @@
         <div class="card-top"><span class="tag ep3">3편</span><span class="tag rank">2위</span><span class="tag">단열</span></div>
         <h3 class="p-name">코멧 국내생산 사계절 우레탄 문풍지 3M, 5개</h3>
         <p class="p-reason">창문 틈으로 새는 바람, 붙이면 끝 · 난방비도 절약</p>
-        <div class="p-price"><b>6,010</b><span class="won">원</span><span class="note">정가 6,600원 · 8% 할인</span></div>
         <a class="buy" href="https://link.coupang.com/a/i34KVLACPc" target="_blank" rel="noopener">쿠팡에서 보기 <span class="arrow">→</span></a>
       </article>
 
@@ -404,7 +404,6 @@
         <div class="card-top"><span class="tag ep3">3편</span><span class="tag rank">3위</span><span class="tag">생활</span></div>
         <h3 class="p-name">홈플래닛 USB 미니 가습기 600ml (무드등)</h3>
         <p class="p-reason">책상에 두면 무드등까지 · 건조한 겨울 필수템</p>
-        <div class="p-price"><b>8,490</b><span class="won">원</span><span class="note">정가 15,000원 · 43% 할인</span></div>
         <a class="buy" href="https://link.coupang.com/a/i34MDgG2dU" target="_blank" rel="noopener">쿠팡에서 보기 <span class="arrow">→</span></a>
       </article>
 
@@ -414,8 +413,8 @@
   <section data-ep="2">
     <div class="sec-head">
       <div>
-        <h2 class="sec-title"><span class="ep-badge">2편</span> 집안 곳곳 만 원 꿀템</h2>
-        <p class="sec-sub">2026.11.28 · 3종 합계 25,430원</p>
+        <h2 class="sec-title"><span class="ep-badge">2편</span> 집안 곳곳, 이 3개면 끝</h2>
+        <p class="sec-sub">2026.11.28 · 3종</p>
       </div>
     </div>
     <div class="video-links">
@@ -428,7 +427,6 @@
         <div class="card-top"><span class="tag ep2">2편</span><span class="tag rank">1위</span><span class="tag">겨울</span></div>
         <h3 class="p-name">더자리 마이블랭킷 극세사 담요</h3>
         <p class="p-reason">겨울엔 이거 하나. 소파에 두고 매일 덮어도 세탁기 OK</p>
-        <div class="p-price"><b>10,900</b><span class="won">원</span><span class="note">정가 14,900원 · 26% 할인</span></div>
         <a class="buy" href="https://link.coupang.com/a/i2yc2SUmtM" target="_blank" rel="noopener">쿠팡에서 보기 <span class="arrow">→</span></a>
       </article>
 
@@ -436,7 +434,6 @@
         <div class="card-top"><span class="tag ep2">2편</span><span class="tag rank">2위</span><span class="tag">욕실</span></div>
         <h3 class="p-name">아필코 욕실 화장실 규조토발매트</h3>
         <p class="p-reason">발에 묻은 물기, 서 있기만 해도 순식간에 흡수</p>
-        <div class="p-price"><b>6,810</b><span class="won">원</span><span class="note">정가 13,300원 · 48% 할인</span></div>
         <a class="buy" href="https://link.coupang.com/a/i2yeTZXd1w" target="_blank" rel="noopener">쿠팡에서 보기 <span class="arrow">→</span></a>
       </article>
 
@@ -444,7 +441,6 @@
         <div class="card-top"><span class="tag ep2">2편</span><span class="tag rank">3위</span><span class="tag">주방</span></div>
         <h3 class="p-name">샤바스 데일리 버블 광 수세미 8개입</h3>
         <p class="p-reason">국산이라 냄새 덜하고 기름때도 싹</p>
-        <div class="p-price"><b>7,720</b><span class="won">원</span><span class="note">정가 9,200원 · 16% 할인</span></div>
         <a class="buy" href="https://link.coupang.com/a/i2yguu42to" target="_blank" rel="noopener">쿠팡에서 보기 <span class="arrow">→</span></a>
       </article>
 
@@ -454,8 +450,8 @@
   <section data-ep="1">
     <div class="sec-head">
       <div>
-        <h2 class="sec-title"><span class="ep-badge b1">1편</span> 만원 한 장 자취 꿀템</h2>
-        <p class="sec-sub">2026.11.27 · 3종 합계 27,900원</p>
+        <h2 class="sec-title"><span class="ep-badge b1">1편</span> 자취 꿀템, 이 3개면 끝</h2>
+        <p class="sec-sub">2026.11.27 · 3종</p>
       </div>
     </div>
     <div class="video-links">
@@ -468,7 +464,6 @@
         <div class="card-top"><span class="tag ep1">1편</span><span class="tag rank">1위</span><span class="tag">조명</span></div>
         <h3 class="p-name">히즈엔 무선 동작 감지 센서등 LED 조명</h3>
         <p class="p-reason">어두워지면 알아서 켜지는 감성 조명</p>
-        <div class="p-price"><b>8,700</b><span class="won">원</span><span class="note">웜옐로우 · 후기 7,800개+</span></div>
         <a class="buy" href="https://link.coupang.com/a/i0LwueMmzY" target="_blank" rel="noopener">쿠팡에서 보기 <span class="arrow">→</span></a>
       </article>
 
@@ -476,7 +471,6 @@
         <div class="card-top"><span class="tag ep1">1편</span><span class="tag rank">2위</span><span class="tag">정리</span></div>
         <h3 class="p-name">쥬롬 마그네틱 선정리 홀더 6개</h3>
         <p class="p-reason">엉킨 충전선, 이거 하나면 정리 끝</p>
-        <div class="p-price"><b>6,300</b><span class="won">원</span><span class="note">6개입 · 개당 1,050원</span></div>
         <a class="buy" href="https://link.coupang.com/a/i0LmKnakeq" target="_blank" rel="noopener">쿠팡에서 보기 <span class="arrow">→</span></a>
       </article>
 
@@ -484,7 +478,6 @@
         <div class="card-top"><span class="tag ep1">1편</span><span class="tag rank">3위</span><span class="tag">생활</span></div>
         <h3 class="p-name">필립스 보풀제거기 GC-026</h3>
         <p class="p-reason">니트 보풀, 3초면 새 옷처럼</p>
-        <div class="p-price"><b>12,900</b><span class="won">원</span><span class="note">정가 25,000원 · 48% 할인</span></div>
         <a class="buy" href="https://link.coupang.com/a/i0Lai3Dxtc" target="_blank" rel="noopener">쿠팡에서 보기 <span class="arrow">→</span></a>
       </article>
 
@@ -498,10 +491,11 @@
 
   <footer>
     <p class="disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br>
-    상품 가격·할인율은 2026년 11월 29일 기준이며, 쿠팡 사정에 따라 달라질 수 있습니다.</p>
+    상품 정보·가격은 각 상품의 쿠팡 페이지에서 직접 확인하실 수 있습니다.</p>
     <div class="foot-links">
       <a href="https://www.youtube.com/@lifetip_zip" target="_blank" rel="noopener">유튜브 @lifetip_zip</a>
       <a href="https://www.instagram.com/kkultip_lifetip/" target="_blank" rel="noopener">인스타 @kkultip_lifetip</a>
+      <a href="https://open.kakao.com/o/phj7NbZi" target="_blank" rel="noopener">카톡 오픈채팅</a>
     </div>
     <p class="copy">© 2026 생활꿀템zip</p>
   </footer>
