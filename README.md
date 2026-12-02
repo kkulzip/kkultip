@@ -11,9 +11,12 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (24종, 2026-12-02 13:00 기준)
+## 수록 상품 (27종, 2026-12-02 20:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 11편 | 1위 | 살림리안 착붙 튼튼 무타공 욕실 일자 수납선반, 2개, 프리미엄 블랙 | 9,650원 (정가 22,100 · 56%) | https://link.coupang.com/a/i9zBszqOfA |
+| 11편 | 2위 | 코멧 물기제거기, 1개 | 5,010원 (정가 7,700 · 34%) | https://link.coupang.com/a/i9zDojLyns |
+| 11편 | 3위 | 리빙베이 하수구 배수구 거름망 화장실, 20개 | 3,900원 (정가 12,900 · 69%) | https://link.coupang.com/a/i9zEZO8Nrg |
 | 10편 | 1위 | 발본다 휴대용 미니 실링기 봉지 과자 비닐 밀봉기 충전식 가정용, White, 1개 | 8,900원 (정가 10,900 · 18%) | https://link.coupang.com/a/i836sxkqqa |
 | 9편 | 1위 | VoltMate 무선 고압세척기 고압세차기 휴대용 세차기 6in1 다기능 4000mAh 듀얼 배터리 5m 호스 접이식 물통 등 세트 포함, 블랙, 8107 | 53,850원 (정가 198,500 · 평점 4.5/645) | https://link.coupang.com/a/i7UQXgEXRc |
 | 8편 | 1위 | 코멧 홈 메쉬 사각 세탁망 50 x 60 cm, 화이트, 4개 | 5,030원 (정가 10,900) | https://link.coupang.com/a/i7oAKsWZZ6 |
