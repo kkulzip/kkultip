@@ -11,9 +11,12 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (28종, 2026-12-03 13:00 기준)
+## 수록 상품 (31종, 2026-12-03 20:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 13편 | 1위 | 코멧 냉장고 정리 트레이, 투명, 10개 | 6,310원 (정가 7,900 · 20%) | https://link.coupang.com/a/jbe22QZUE8 |
+| 13편 | 2위 | 코멧 국내생산 BPA FREE 클리어 직사각 밀폐용기, 4개, 400ml | 8,590원 (정가 14,270 · 39%) | https://link.coupang.com/a/jbe5Rr8Ism |
+| 13편 | 3위 | 탐사 대용량 냄새 잡는 냉장고 탈취제 녹차성분 함유, 420g, 2개 | 5,100원 (정가 10,400 · 50%) | https://link.coupang.com/a/jbe8bOr8zQ |
 | 12편 | 1위 | Vacbird 이불정리 압축팩 진공 펌프 세트 3D 입체 특대형 겨울이불 패딩 수납 압축 재사용, 1세트, 9개입 | 6,690원 (정가 29,990 · 77%) | https://link.coupang.com/a/jaIyZ7rUA0 |
 | 11편 | 1위 | 살림리안 착붙 튼튼 무타공 욕실 일자 수납선반, 2개, 프리미엄 블랙 | 9,650원 (정가 22,100 · 56%) | https://link.coupang.com/a/i9zBszqOfA |
 | 11편 | 2위 | 코멧 물기제거기, 1개 | 5,010원 (정가 7,700 · 34%) | https://link.coupang.com/a/i9zDojLyns |
