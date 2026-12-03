@@ -11,9 +11,10 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (27종, 2026-12-02 20:30 기준)
+## 수록 상품 (28종, 2026-12-03 13:00 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 12편 | 1위 | Vacbird 이불정리 압축팩 진공 펌프 세트 3D 입체 특대형 겨울이불 패딩 수납 압축 재사용, 1세트, 9개입 | 6,690원 (정가 29,990 · 77%) | https://link.coupang.com/a/jaIyZ7rUA0 |
 | 11편 | 1위 | 살림리안 착붙 튼튼 무타공 욕실 일자 수납선반, 2개, 프리미엄 블랙 | 9,650원 (정가 22,100 · 56%) | https://link.coupang.com/a/i9zBszqOfA |
 | 11편 | 2위 | 코멧 물기제거기, 1개 | 5,010원 (정가 7,700 · 34%) | https://link.coupang.com/a/i9zDojLyns |
 | 11편 | 3위 | 리빙베이 하수구 배수구 거름망 화장실, 20개 | 3,900원 (정가 12,900 · 69%) | https://link.coupang.com/a/i9zEZO8Nrg |
