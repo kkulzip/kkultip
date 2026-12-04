@@ -11,9 +11,12 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (32종, 2026-12-04 13:00 기준)
+## 수록 상품 (35종, 2026-12-04 20:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 15편 | 1위 | 스피디 양면발열 손난로 겸 보조배터리 5200mAh, SPE-B2DHWP01, 블랙 | 8,400원 (정가 29,660 · 71%) | https://link.coupang.com/a/jcTwbK5GeW |
+| 15편 | 2위 | 모노픽 겨울 방한 목토시 프리미엄 넥워머, 2장 세트 | 9,800원 (정가 24,500 · 60%) | https://link.coupang.com/a/jcTx1R7zi0 |
+| 15편 | 3위 | 오브엔 발 편한 겨울 방한 양털 털깔창, 1세트 | 8,400원 (정가 12,870 · 34%) | https://link.coupang.com/a/jcTzklAHq8 |
 | 14편 | 1위 | 오지렌 네임스티커 감열식 라벨프린터 라벨기 화이트, WP9529(화이트), 1개 | 19,900원 (정가 21,890 · 9%) | https://link.coupang.com/a/jcnhSq4Ubk |
 | 13편 | 1위 | 코멧 냉장고 정리 트레이, 투명, 10개 | 6,310원 (정가 7,900 · 20%) | https://link.coupang.com/a/jbe22QZUE8 |
 | 13편 | 2위 | 코멧 국내생산 BPA FREE 클리어 직사각 밀폐용기, 4개, 400ml | 8,590원 (정가 14,270 · 39%) | https://link.coupang.com/a/jbe5Rr8Ism |
