@@ -11,9 +11,10 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (31종, 2026-12-03 20:30 기준)
+## 수록 상품 (32종, 2026-12-04 13:00 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 14편 | 1위 | 오지렌 네임스티커 감열식 라벨프린터 라벨기 화이트, WP9529(화이트), 1개 | 19,900원 (정가 21,890 · 9%) | https://link.coupang.com/a/jcnhSq4Ubk |
 | 13편 | 1위 | 코멧 냉장고 정리 트레이, 투명, 10개 | 6,310원 (정가 7,900 · 20%) | https://link.coupang.com/a/jbe22QZUE8 |
 | 13편 | 2위 | 코멧 국내생산 BPA FREE 클리어 직사각 밀폐용기, 4개, 400ml | 8,590원 (정가 14,270 · 39%) | https://link.coupang.com/a/jbe5Rr8Ism |
 | 13편 | 3위 | 탐사 대용량 냄새 잡는 냉장고 탈취제 녹차성분 함유, 420g, 2개 | 5,100원 (정가 10,400 · 50%) | https://link.coupang.com/a/jbe8bOr8zQ |
