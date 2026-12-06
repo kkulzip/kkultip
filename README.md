@@ -11,9 +11,12 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (40종, 2026-12-06 13:00 기준)
+## 수록 상품 (43종, 2026-12-06 15:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 19편 | 1위 | 왓템 혁신 무타공 문걸이 핸거 후크 12구, 1개, 아이보리-내추럴 | 18,300원 (정가 25,800 · 29%) | https://link.coupang.com/a/jfRTbTFMia |
+| 19편 | 2위 | 코멧 이동식 틈새 선반, 화이트, 1개 | 12,990원 (정가 19,800 · 34%) | https://link.coupang.com/a/jfRRnGRbtA |
+| 19편 | 3위 | Veralool 튼튼한 세탁기 건조기 선반 3단, 1개, 화이트 | 14,070원 (정가 19,750 · 28%, 72×25×155cm·내경 68cm·리뷰 119개) | https://link.coupang.com/a/jfRPDF0YtU |
 | 18편 | 추천 | 홈플래닛 핸디형 스탠드 스팀다리미, MW-801 | 26,990원 (정가 59,900 · 54%, 예열 15초·물통 280ml·1,500W·0.87kg) | https://link.coupang.com/a/jfHdQlHYcu |
 | 17편 | 1위 | leoq 높이조절 슈즈렉 현관 신발장 정리대, 10개, 오프화이트 | 16,900원 (정가 40,000 · 57%) | https://link.coupang.com/a/jecS7tJizA |
 | 17편 | 2위 | 카프 가정 휴대용 신발 건조기 KF-DL3, 화이트 | 14,900원 (정가 21,900 · 31%) | https://link.coupang.com/a/jecUsBSaf6 |
