@@ -11,9 +11,10 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (39종, 2026-12-05 15:30 기준)
+## 수록 상품 (40종, 2026-12-06 13:00 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 18편 | 추천 | 홈플래닛 핸디형 스탠드 스팀다리미, MW-801 | 26,990원 (정가 59,900 · 54%, 예열 15초·물통 280ml·1,500W·0.87kg) | https://link.coupang.com/a/jfHdQlHYcu |
 | 17편 | 1위 | leoq 높이조절 슈즈렉 현관 신발장 정리대, 10개, 오프화이트 | 16,900원 (정가 40,000 · 57%) | https://link.coupang.com/a/jecS7tJizA |
 | 17편 | 2위 | 카프 가정 휴대용 신발 건조기 KF-DL3, 화이트 | 14,900원 (정가 21,900 · 31%) | https://link.coupang.com/a/jecUsBSaf6 |
 | 17편 | 3위 | 코멧 홈 미끄럼방지 쿠션 코일 현관 매트, 그레이 + 블랙, 1개 | 10,990원 (정가 18,000 · 38%) | https://link.coupang.com/a/jecVWy3vLU |
