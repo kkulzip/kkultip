@@ -11,9 +11,12 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (43종, 2026-12-06 15:30 기준)
+## 수록 상품 (46종, 2026-12-06 20:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 20편 | 1위 | 엔루즈 흡착식 물빠짐 음식물 쓰레기 거름망, 1개, 화이트 | 6,620원 (정가 25,800 · 74%) | https://link.coupang.com/a/jgc4JrqSPY |
+| 20편 | 2위 | 코멧 생분해 음식물쓰레기 봉투 50매, 1개, 3.5L | 9,990원 (정가 13,900 · 28%) | https://link.coupang.com/a/jgc5GjMnzE |
+| 20편 | 3위 | 코멧 키친 주방 걸이형 휴지통 7L, 화이트 | 7,980원 (정가 13,500 · 40%, 상품평 1,475) | https://link.coupang.com/a/jgc2ijl8jQ |
 | 19편 | 1위 | 왓템 혁신 무타공 문걸이 핸거 후크 12구, 1개, 아이보리-내추럴 | 18,300원 (정가 25,800 · 29%) | https://link.coupang.com/a/jfRTbTFMia |
 | 19편 | 2위 | 코멧 이동식 틈새 선반, 화이트, 1개 | 12,990원 (정가 19,800 · 34%) | https://link.coupang.com/a/jfRRnGRbtA |
 | 19편 | 3위 | Veralool 튼튼한 세탁기 건조기 선반 3단, 1개, 화이트 | 14,070원 (정가 19,750 · 28%, 72×25×155cm·내경 68cm·리뷰 119개) | https://link.coupang.com/a/jfRPDF0YtU |
