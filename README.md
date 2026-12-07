@@ -11,9 +11,15 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (47종, 2026-12-07 13:00 기준)
+## 수록 상품 (53종, 2026-12-07 20:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 23편 | 1위 | 코멧 결로방지 물흡수 테이프 10cm x 5m, 1개 | 10,640원 (정가 17,300 · 38%) | https://link.coupang.com/a/jhSlGVHi2K |
+| 23편 | 2위 | 두리테크 단열 에어캡 창문형 뽁뽁이 3중 냉기차단, 1개 | 16,900원 (정가 27,800 · 39%) | https://link.coupang.com/a/jhSnOntU9k |
+| 23편 | 3위 | 홈플래닛 대용량 옷걸이형 제습제, 400g, 10개 | 11,990원 (정가 18,900 · 36%) | https://link.coupang.com/a/jhSjQAQtbM |
+| 22편 | 1위 | 코멧 키친 접이식 레인지 가림막 아이보리 + 파우치 세트, 1세트 | 15,890원 (정가 29,000 · 45%) | https://link.coupang.com/a/jhwznTqxOe |
+| 22편 | 2위 | 생활상점 오일쉴드 주방 보호필름 투명 시트지 오염방지 기름방지, 1개 | 14,900원 (정가 28,900 · 48%) | https://link.coupang.com/a/jhwATWH6vQ |
+| 22편 | 3위 | 탐사 기름때 세정제, 780ml, 4개 | 12,640원 (정가 17,580 · 28%) | https://link.coupang.com/a/jhwCqeQxSm |
 | 21편 | 추천 | 리바인 무선 만능 전동 다용도 화장실 욕실 청소기 9in1 분리형 방수, 1개, 화이트 | 36,480원 (정가 39,800 · 8%, 상품평 458) | https://link.coupang.com/a/jhlG1cm0RM |
 | 20편 | 1위 | 엔루즈 흡착식 물빠짐 음식물 쓰레기 거름망, 1개, 화이트 | 6,620원 (정가 25,800 · 74%) | https://link.coupang.com/a/jgc4JrqSPY |
 | 20편 | 2위 | 코멧 생분해 음식물쓰레기 봉투 50매, 1개, 3.5L | 9,990원 (정가 13,900 · 28%) | https://link.coupang.com/a/jgc5GjMnzE |
