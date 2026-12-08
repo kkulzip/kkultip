@@ -11,9 +11,12 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (54종, 2026-12-08 13:00 기준)
+## 수록 상품 (57종, 2026-12-08 15:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 25편 | 1위 | 코멧 싱크대 배수구 거름망, 500개 | 4,490원 (정가 15,700 · 71%) | https://link.coupang.com/a/jjbFJdAgSa |
+| 25편 | 2위 | 코멧 클린마스터 삼중 압축기 뚫어뻥, 블랙 | 4,490원 (정가 8,900 · 49%) | https://link.coupang.com/a/jjbEGtssLI |
+| 25편 | 3위 | 올데잇 국내 특허 냄새제거 자동개폐 싱크대 전용 배수구 트랩 대형, 실버, 1개 | 7,500원 (정가 7,500) | https://link.coupang.com/a/jjbDNlJJ1M |
 | 24편 | 추천 | 린보 12L 미니 세탁기 소형 속옷 양말 전용 탈수 일체형 세탁기 저소음 강력세척, 화이트, F7906 | 36,600원 (정가 73,600 · 50%, 상품평 417) | https://link.coupang.com/a/jibk72Ywfc |
 | 23편 | 1위 | 코멧 결로방지 물흡수 테이프 10cm x 5m, 1개 | 10,640원 (정가 17,300 · 38%) | https://link.coupang.com/a/jhSlGVHi2K |
 | 23편 | 2위 | 두리테크 단열 에어캡 창문형 뽁뽁이 3중 냉기차단, 1개 | 16,900원 (정가 27,800 · 39%) | https://link.coupang.com/a/jhSnOntU9k |
