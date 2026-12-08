@@ -11,9 +11,12 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (57종, 2026-12-08 15:30 기준)
+## 수록 상품 (60종, 2026-12-08 20:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 26편 | 1위 | 코멧 홈 메쉬 침구 세탁망 XL 120 x 120 cm, 화이트, 1개 | 6,990원 (정가 9,990 · 30%) | https://link.coupang.com/a/jjwPrPS3dA |
+| 26편 | 2위 | 투데이리빙 2개 세트 원형 이불 건조대 옷걸이 빨랫대, 실버 | 7,900원 (정가 38,000 · 79%) | https://link.coupang.com/a/jjwQV19bqu |
+| 26편 | 3위 | 체루미 대형 양면 먼지 제거 브러쉬 1+1, 2개, 화이트레드 | 4,900원 (정가 10,000 · 51%) | https://link.coupang.com/a/jjwSVrDtAG |
 | 25편 | 1위 | 코멧 싱크대 배수구 거름망, 500개 | 4,490원 (정가 15,700 · 71%) | https://link.coupang.com/a/jjbFJdAgSa |
 | 25편 | 2위 | 코멧 클린마스터 삼중 압축기 뚫어뻥, 블랙 | 4,490원 (정가 8,900 · 49%) | https://link.coupang.com/a/jjbEGtssLI |
 | 25편 | 3위 | 올데잇 국내 특허 냄새제거 자동개폐 싱크대 전용 배수구 트랩 대형, 실버, 1개 | 7,500원 (정가 7,500) | https://link.coupang.com/a/jjbDNlJJ1M |
