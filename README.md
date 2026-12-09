@@ -11,9 +11,12 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (61종, 2026-12-09 13:00 기준)
+## 수록 상품 (64종, 2026-12-09 15:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 28편 | 1위 | 홈스타 바르는 곰팡이 싹 세정제, 120ml, 3개 | 10,490원 (정가 10,700 · 1%) | https://link.coupang.com/a/jkQdX8cngi |
+| 28편 | 2위 | Vtech 곰팡이와 세균방지용 타일줄눈 보수제 200g, 2개 | 10,270원 | https://link.coupang.com/a/jkQeW3ZLoW |
+| 28편 | 3위 | 스카치브라이트 타일 및 틈새 브러쉬, 혼합색상, 2개 | 7,050원 | https://link.coupang.com/a/jkQbWQOUBE |
 | 27편 | 추천 | 루베나 KC인증 무선 전동 미니 다지기 6중날 강화유리, 1개, 그린 | 29,400원 (정가 60,000 · 51%) | https://link.coupang.com/a/jkFP1DBwVV |
 | 26편 | 1위 | 코멧 홈 메쉬 침구 세탁망 XL 120 x 120 cm, 화이트, 1개 | 6,990원 (정가 9,990 · 30%) | https://link.coupang.com/a/jjwPrPS3dA |
 | 26편 | 2위 | 투데이리빙 2개 세트 원형 이불 건조대 옷걸이 빨랫대, 실버 | 7,900원 (정가 38,000 · 79%) | https://link.coupang.com/a/jjwQV19bqu |
