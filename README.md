@@ -11,9 +11,12 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (64종, 2026-12-09 15:30 기준)
+## 수록 상품 (67종, 2026-12-09 20:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 29편 | 1위 | 핑기 차량용제습제 미니싱글팩 150g, 반복 재사용가능, 1개 | 10,800원 | https://link.coupang.com/a/jlbXgPv5no |
+| 29편 | 2위 | 소낙스 김서림 방지제 관리용품, 500ml, 1개 | 10,210원 (정가 19,300 · 47%) | https://link.coupang.com/a/jlbYm9WGg8 |
+| 29편 | 3위 | 불스원 레인OK 성에제거 스프레이, 1개, 400ml | 7,470원 (정가 12,400 · 39%) | https://link.coupang.com/a/jlbZlHwz3k |
 | 28편 | 1위 | 홈스타 바르는 곰팡이 싹 세정제, 120ml, 3개 | 10,490원 (정가 10,700 · 1%) | https://link.coupang.com/a/jkQdX8cngi |
 | 28편 | 2위 | Vtech 곰팡이와 세균방지용 타일줄눈 보수제 200g, 2개 | 10,270원 | https://link.coupang.com/a/jkQeW3ZLoW |
 | 28편 | 3위 | 스카치브라이트 타일 및 틈새 브러쉬, 혼합색상, 2개 | 7,050원 | https://link.coupang.com/a/jkQbWQOUBE |
