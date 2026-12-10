@@ -11,9 +11,12 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (68종, 2026-12-10 13:00 기준)
+## 수록 상품 (74종, 2026-12-10 20:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 32편 | 1위 | 홈스타 세탁조 클리너 버블워시, 200g, 2개 | 9,700원 (정가 11,800 · 17%) | https://link.coupang.com/a/jmQMHSV1Fc |
+| 32편 | 2위 | 라인오브 드럼 세탁기 틈새 만능 청소솔 1+1, 2개, 블랙 | 4,900원 (정가 15,900 · 69%) | https://link.coupang.com/a/jmQOmFDKyy |
+| 32편 | 3위 | 코멧 홈 세탁기 건조기 자석 도어 스토퍼, 화이트, 1개 | 5,790원 (정가 8,000 · 27%) | https://link.coupang.com/a/jmQP49oC5I |
 | 30편 | 추천 | SMIRIA 보풀제거기 휴대용 의류 6중날 유무선 겸용, 화이트/블랙, M15 | 17,640원 (정가 36,900 · 52%, 상품평 164) | https://link.coupang.com/a/jmkOzjA4gm |
 | 29편 | 1위 | 핑기 차량용제습제 미니싱글팩 150g, 반복 재사용가능, 1개 | 10,800원 | https://link.coupang.com/a/jlbXgPv5no |
 | 29편 | 2위 | 소낙스 김서림 방지제 관리용품, 500ml, 1개 | 10,210원 (정가 19,300 · 47%) | https://link.coupang.com/a/jlbYm9WGg8 |
