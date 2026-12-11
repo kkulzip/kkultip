@@ -11,9 +11,12 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (75종, 2026-12-11 13:00 기준)
+## 수록 상품 (78종, 2026-12-11 15:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 34편 | 1위 | 코멧 홈 단열 아일렛 암막 커튼 | 9,990원 (정가 20,900 · 52%, 사이즈 옵션 있음) | https://link.coupang.com/a/jmTli9ayBg |
+| 34편 | 2위 | 쓰리엠 굿나잇 이어플러그 프리미엄, 1개, 15쌍 | 10,350원 | https://link.coupang.com/a/jmTpjqFDwq |
+| 34편 | 3위 | 꿀잠구리 100% 암막 3D 입체 수면안대, 눈눌림 없는 빛샘방지 | 12,800원 (정가 20,000 · 36%) | https://link.coupang.com/a/jmTqPlKfTw |
 | 33편 | 추천 | 닥터김강 전동 충전식 발각질제거기, 화이트 (USB 충전식) | 17,680원 (정가 69,900 · 74%, 상품평 6,842) | https://link.coupang.com/a/jmTgZbrilp |
 | 32편 | 1위 | 홈스타 세탁조 클리너 버블워시, 200g, 2개 | 9,700원 (정가 11,800 · 17%) | https://link.coupang.com/a/jmQMHSV1Fc |
 | 32편 | 2위 | 라인오브 드럼 세탁기 틈새 만능 청소솔 1+1, 2개, 블랙 | 4,900원 (정가 15,900 · 69%) | https://link.coupang.com/a/jmQOmFDKyy |
