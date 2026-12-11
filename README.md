@@ -11,9 +11,10 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (78종, 2026-12-11 15:30 기준)
+## 수록 상품 (79종, 2026-12-11 20:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 35편 | 추천 | 피어나다 틈새 실리콘 문풍지 35mm x 6m, 5개 | 12,500원 (1개당 2,500원, 무료배송, 상품평 76) | https://link.coupang.com/a/jm1edMj45A |
 | 34편 | 1위 | 코멧 홈 단열 아일렛 암막 커튼 | 9,990원 (정가 20,900 · 52%, 사이즈 옵션 있음) | https://link.coupang.com/a/jmTli9ayBg |
 | 34편 | 2위 | 쓰리엠 굿나잇 이어플러그 프리미엄, 1개, 15쌍 | 10,350원 | https://link.coupang.com/a/jmTpjqFDwq |
 | 34편 | 3위 | 꿀잠구리 100% 암막 3D 입체 수면안대, 눈눌림 없는 빛샘방지 | 12,800원 (정가 20,000 · 36%) | https://link.coupang.com/a/jmTqPlKfTw |
