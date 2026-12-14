@@ -11,9 +11,12 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (83종, 2026-12-12 15:30 기준)
+## 수록 상품 (99종, 2026-12-14 15:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 43편 | 1위 | THANKIN 304 스테인레스 스틸 항균 도마, 1개, 실버(XL 30x44) | 15,900원 (정가 37,200 · 57%) | https://link.coupang.com/a/js0tYruzFQ |
+| 43편 | 2위 | 타오미 TPU 도마 스탠드 거치대 3구 SS01, 1개, 실버 | 15,900원 (정가 23,000 · 30%) | https://link.coupang.com/a/js0vGRO47M |
+| 43편 | 3위 | 하세가와 도마 전용 브러시 수세미 CBB-100, 1개 | 14,200원 | https://link.coupang.com/a/js0xpxHF2O |
 | 37편 | 1위 | 케이브로스 6구 전선 스트랩 전원 콘센트 멀티탭 정리함 세트, 화이트 | 14,700원 (정가 16,700 · 11%) | https://link.coupang.com/a/jpO6egtAOG |
 | 37편 | 2위 | 바이솜 투명 케이블 선 정리 홀더 클립, CL95RA, 16개 | 9,900원 (정가 29,900 · 66%) | https://link.coupang.com/a/jpO4Jayhem |
 | 37편 | 3위 | 메이크마인 PVC 바닥 케이블 전선 압방지 몰딩 3M 테이프형, 블랙 + 옐로우 | 15,550원 | https://link.coupang.com/a/jpO28MCmEm |
