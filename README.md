@@ -11,9 +11,12 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (106종, 2026-12-15 15:30 기준)
+## 수록 상품 (109종, 2026-12-15 20:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 47편 | 1위 | 홈백신 1분 스팀 전자레인지 클리너 10p, 1개 | 8,450원 | https://link.coupang.com/a/jtx7eX4hhI |
+| 47편 | 2위 | nimin 초강력 기름때제거제 전자레인지 세정제 500ml, 2개 | 9,900원 | https://link.coupang.com/a/jtx73IYciy |
+| 47편 | 3위 | 레이크젠 비산방지 전자레인지용 덮개, 밀키화이트 | 9,990원 | https://link.coupang.com/a/jtx59ln90m |
 | 46편 | 1위 | Briturn 욕실 흡착식 절이식 수건걸이, 그레이, 1개 | 8,620원 | https://link.coupang.com/a/jtx42HBU7g |
 | 46편 | 2위 | 코멧 홈 규조토 욕실 매트, 그레이 | 8,990원 | https://link.coupang.com/a/jtx29iSUSG |
 | 46편 | 3위 | 네이처리빙 모던데일 뽀송 욕실 발매트 2p, 그레이 | 8,910원 | https://link.coupang.com/a/jtx4bl9Rvw |
