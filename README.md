@@ -11,9 +11,13 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (99종, 2026-12-14 15:30 기준)
+## 수록 상품 (103종, 2026-12-15 13:00 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 45편 | 1위 | 로엔트 초음파 안경 세척기 가정용 주얼리 클리너, 퓨어클린 화이트, 1개 | 19,000원 | https://link.coupang.com/a/jtx13PBOtX |
+| 44편 | 1위 | 반영구 펫 돌돌이 미세털 강력 제거 고양이 털 제거기, 1개, 화이트 | 10,930원 (정가 16,250 · 32%) | https://link.coupang.com/a/jtuBBzGNEW |
+| 44편 | 2위 | 레니움 클린퍼 고양이털 제거기 대형, 2개, 심플그레이 | 15,900원 (정가 23,000 · 30%) | https://link.coupang.com/a/jtuHBRcJPg |
+| 44편 | 3위 | 사계절 소파 커버 고탄력 소파덮개 샤닐 원단, 1개, 흰색 | 14,900원 (정가 31,800 · 53%) | https://link.coupang.com/a/jtuJoyJOG4 |
 | 43편 | 1위 | THANKIN 304 스테인레스 스틸 항균 도마, 1개, 실버(XL 30x44) | 15,900원 (정가 37,200 · 57%) | https://link.coupang.com/a/js0tYruzFQ |
 | 43편 | 2위 | 타오미 TPU 도마 스탠드 거치대 3구 SS01, 1개, 실버 | 15,900원 (정가 23,000 · 30%) | https://link.coupang.com/a/js0vGRO47M |
 | 43편 | 3위 | 하세가와 도마 전용 브러시 수세미 CBB-100, 1개 | 14,200원 | https://link.coupang.com/a/js0xpxHF2O |
