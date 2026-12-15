@@ -11,9 +11,12 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (103종, 2026-12-15 13:00 기준)
+## 수록 상품 (106종, 2026-12-15 15:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 46편 | 1위 | Briturn 욕실 흡착식 절이식 수건걸이, 그레이, 1개 | 8,620원 | https://link.coupang.com/a/jtx42HBU7g |
+| 46편 | 2위 | 코멧 홈 규조토 욕실 매트, 그레이 | 8,990원 | https://link.coupang.com/a/jtx29iSUSG |
+| 46편 | 3위 | 네이처리빙 모던데일 뽀송 욕실 발매트 2p, 그레이 | 8,910원 | https://link.coupang.com/a/jtx4bl9Rvw |
 | 45편 | 1위 | 로엔트 초음파 안경 세척기 가정용 주얼리 클리너, 퓨어클린 화이트, 1개 | 19,000원 | https://link.coupang.com/a/jtx13PBOtX |
 | 44편 | 1위 | 반영구 펫 돌돌이 미세털 강력 제거 고양이 털 제거기, 1개, 화이트 | 10,930원 (정가 16,250 · 32%) | https://link.coupang.com/a/jtuBBzGNEW |
 | 44편 | 2위 | 레니움 클린퍼 고양이털 제거기 대형, 2개, 심플그레이 | 15,900원 (정가 23,000 · 30%) | https://link.coupang.com/a/jtuHBRcJPg |
