@@ -11,9 +11,12 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (110종, 2026-12-16 13:00 기준)
+## 수록 상품 (113종, 2026-12-16 15:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 49편 | 1위 | 코멧 실리콘 물빠짐 식기건조 매트 특대형, 1개 | 7,190원 | https://link.coupang.com/a/jvcYilygI8 |
+| 49편 | 2위 | 코멧 홈 모던 식기건조대 1단, 화이트+우드 | 12,270원 | https://link.coupang.com/a/jvcZVxM2y4 |
+| 49편 | 3위 | 스토피아 식기건조 시그니처 물빠짐 트레이, 아이보리, 1개 | 6,900원 | https://link.coupang.com/a/jvc1v8BrYz |
 | 48편 | 1위 | [10초 심층 세정] 초음파 과일 및 채소 세척기 | 11,820원 (정가 68,000 · 82%) | https://link.coupang.com/a/jvcsfglMRw |
 | 47편 | 1위 | 홈백신 1분 스팀 전자레인지 클리너 10p, 1개 | 8,450원 | https://link.coupang.com/a/jtx7eX4hhI |
 | 47편 | 2위 | nimin 초강력 기름때제거제 전자레인지 세정제 500ml, 2개 | 9,900원 | https://link.coupang.com/a/jtx73IYciy |
