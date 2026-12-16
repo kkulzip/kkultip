@@ -11,9 +11,12 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (113종, 2026-12-16 15:30 기준)
+## 수록 상품 (114종, 2026-12-16 20:15 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 50편 | 1위 | 키레하 5세대 듀얼블레이드 양방향 만능 채칼 | 8,900원 | https://link.coupang.com/a/jvdREdYNMq |
+| 50편 | 2위 | 리빙선데이 스마트 6종 채칼 세트 | 7,970원 | https://link.coupang.com/a/jvdTRc2hmS |
+| 50편 | 3위 | 올릭 만능 슬라이서 채반 + 채칼 6종 세트 | 9,900원 | https://link.coupang.com/a/jvdVRhguw8 |
 | 49편 | 1위 | 코멧 실리콘 물빠짐 식기건조 매트 특대형, 1개 | 7,190원 | https://link.coupang.com/a/jvcYilygI8 |
 | 49편 | 2위 | 코멧 홈 모던 식기건조대 1단, 화이트+우드 | 12,270원 | https://link.coupang.com/a/jvcZVxM2y4 |
 | 49편 | 3위 | 스토피아 식기건조 시그니처 물빠짐 트레이, 아이보리, 1개 | 6,900원 | https://link.coupang.com/a/jvc1v8BrYz |
