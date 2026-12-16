@@ -11,9 +11,10 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (109종, 2026-12-15 20:30 기준)
+## 수록 상품 (110종, 2026-12-16 13:00 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 48편 | 1위 | [10초 심층 세정] 초음파 과일 및 채소 세척기 | 11,820원 (정가 68,000 · 82%) | https://link.coupang.com/a/jvcsfglMRw |
 | 47편 | 1위 | 홈백신 1분 스팀 전자레인지 클리너 10p, 1개 | 8,450원 | https://link.coupang.com/a/jtx7eX4hhI |
 | 47편 | 2위 | nimin 초강력 기름때제거제 전자레인지 세정제 500ml, 2개 | 9,900원 | https://link.coupang.com/a/jtx73IYciy |
 | 47편 | 3위 | 레이크젠 비산방지 전자레인지용 덮개, 밀키화이트 | 9,990원 | https://link.coupang.com/a/jtx59ln90m |
