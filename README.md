@@ -11,9 +11,10 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (114종, 2026-12-16 20:15 기준)
+## 수록 상품 (115종, 2026-12-17 12:45 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 51편 | 추천 | 보스코 720도 회전 주방수전헤드 3단 물분사형 수전 절수 싱크대 헤드, 1개 | 4,900원 | https://link.coupang.com/a/jvgpMR9ydE |
 | 50편 | 1위 | 키레하 5세대 듀얼블레이드 양방향 만능 채칼 | 8,900원 | https://link.coupang.com/a/jvdREdYNMq |
 | 50편 | 2위 | 리빙선데이 스마트 6종 채칼 세트 | 7,970원 | https://link.coupang.com/a/jvdTRc2hmS |
 | 50편 | 3위 | 올릭 만능 슬라이서 채반 + 채칼 6종 세트 | 9,900원 | https://link.coupang.com/a/jvdVRhguw8 |
