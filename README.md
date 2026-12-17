@@ -11,9 +11,12 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (115종, 2026-12-17 12:45 기준)
+## 수록 상품 (118종, 2026-12-17 15:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 52편 | 1위 | 디오벨러 높은턱 360도 회전 트레이, 투명 | 7,990원 | https://link.coupang.com/a/jvgvLxI2i4 |
+| 52편 | 2위 | 아케이바이 고급형 싱크대 도어 보관함, 화이트, 2개 | 10,890원 | https://link.coupang.com/a/jvgxYA8Saq |
+| 52편 | 3위 | 길이조절 확장형 서랍 정리함, 화이트 | 8,300원 | https://link.coupang.com/a/jvgz2rrMjY |
 | 51편 | 추천 | 보스코 720도 회전 주방수전헤드 3단 물분사형 수전 절수 싱크대 헤드, 1개 | 4,900원 | https://link.coupang.com/a/jvgpMR9ydE |
 | 50편 | 1위 | 키레하 5세대 듀얼블레이드 양방향 만능 채칼 | 8,900원 | https://link.coupang.com/a/jvdREdYNMq |
 | 50편 | 2위 | 리빙선데이 스마트 6종 채칼 세트 | 7,970원 | https://link.coupang.com/a/jvdTRc2hmS |
