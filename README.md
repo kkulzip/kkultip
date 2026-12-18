@@ -11,9 +11,12 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (125종, 2026-12-18 15:30 기준)
+## 수록 상품 (128종, 2026-12-18 20:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 56편 | 1위 | 마하 온도조절 미니 컵워머 화이트, M308 | 8,910원 | https://link.coupang.com/a/jvkOEQV40G |
+| 56편 | 2위 | 대용량 316 스텐 보온 주전자 보온 티포트, 블랙, 1L | 11,900원 | https://link.coupang.com/a/jvkNryPylE |
+| 56편 | 3위 | 코멧 진공 스테인리스 텀블러 + 손잡이 + 빨대뚜껑, 블랙, 900ml | 9,690원 | https://link.coupang.com/a/jvkL7UGjT2 |
 | 55편 | 1위 | 무선 탁상용 선풍기 에어링 탁상팬 걸이형 서큘레이터, 화이트, DF-02 | 9,900원 | https://link.coupang.com/a/jvkKQD0D8u |
 | 55편 | 2위 | 탐사 옷걸이형 퍼퓸방향 습기제거제 소프트코튼향, 200g, 4개 | 5,990원 | https://link.coupang.com/a/jvkIW3mre3 |
 | 55편 | 3위 | 부케가르니 습기제거제 서랍형 본품, 45g, 20개 | 11,900원 | https://link.coupang.com/a/jvkGUDbHVs |
