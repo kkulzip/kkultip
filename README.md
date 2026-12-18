@@ -11,9 +11,10 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (121종, 2026-12-17 20:30 기준)
+## 수록 상품 (122종, 2026-12-18 13:00 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 54편 | 추천 | 바세린 데일리 모이스처 핸드크림, 500ml, 2개 | 8,900원 | https://link.coupang.com/a/jvkEI2oXPF |
 | 53편 | 1위 | 스피디 양면발열 손난로 겸 보조배터리 5200mAh, SPE-B2DHWP01, 블랙 | 8,990원 | https://link.coupang.com/a/jvgOWEiT8L |
 | 53편 | 2위 | 하루온 붙이는 핫팩 50g 10개입, 2개 | 7,980원 | https://link.coupang.com/a/jvgNugLzm8 |
 | 53편 | 3위 | 이지하임 4켤레 무압박 남녀공용 수면양말 세트 | 8,400원 | https://link.coupang.com/a/jvgGyuliea |
