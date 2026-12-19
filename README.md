@@ -11,9 +11,10 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (128종, 2026-12-18 20:30 기준)
+## 수록 상품 (129종, 2026-12-19 13:00 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 57편 | 추천 | 위너스 타임랙 환풍기용 10분, 1개 | 7,800원 | https://link.coupang.com/a/jvnftZR0ea |
 | 56편 | 1위 | 마하 온도조절 미니 컵워머 화이트, M308 | 8,910원 | https://link.coupang.com/a/jvkOEQV40G |
 | 56편 | 2위 | 대용량 316 스텐 보온 주전자 보온 티포트, 블랙, 1L | 11,900원 | https://link.coupang.com/a/jvkNryPylE |
 | 56편 | 3위 | 코멧 진공 스테인리스 텀블러 + 손잡이 + 빨대뚜껑, 블랙, 900ml | 9,690원 | https://link.coupang.com/a/jvkL7UGjT2 |
