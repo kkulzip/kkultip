@@ -11,9 +11,12 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (132종, 2026-12-19 15:30 기준)
+## 수록 상품 (135종, 2026-12-19 20:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 59편 | 1위 | 타포 미니 스마트 Wi-Fi 플러그, 72mm, 1개 | 13,400원 | https://link.coupang.com/a/jvm9JdsG5Y |
+| 59편 | 2위 | 엠비에프 24시간 절전형 타이머 콘센트 스위치 1구 MBF-TSW24A | 7,830원 | https://link.coupang.com/a/jvna5G393s |
+| 59편 | 3위 | 써지오 개별 멀티탭 3구 DH-2039-RT + 안전커버 | 8,700원 | https://link.coupang.com/a/jvncmZGd2W |
 | 58편 | 1위 | 메이킹필터 후드제조사 납품 국산 3중망 주방 후드필터, 1개 | 11,000원 | https://link.coupang.com/a/jvm4Ow1u9Y |
 | 58편 | 2위 | 홈스타 맥스 렌지후드 클리너, 500ml, 1개 | 5,280원 | https://link.coupang.com/a/jvm79uAv6q |
 | 58편 | 3위 | 플랜젯 후드싹망 잘라쓰는 대용량 주방후드커버 필터세트 | 11,500원 | https://link.coupang.com/a/jvm6Ev6CAe |
