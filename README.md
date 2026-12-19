@@ -11,9 +11,12 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (129종, 2026-12-19 13:00 기준)
+## 수록 상품 (132종, 2026-12-19 15:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 58편 | 1위 | 메이킹필터 후드제조사 납품 국산 3중망 주방 후드필터, 1개 | 11,000원 | https://link.coupang.com/a/jvm4Ow1u9Y |
+| 58편 | 2위 | 홈스타 맥스 렌지후드 클리너, 500ml, 1개 | 5,280원 | https://link.coupang.com/a/jvm79uAv6q |
+| 58편 | 3위 | 플랜젯 후드싹망 잘라쓰는 대용량 주방후드커버 필터세트 | 11,500원 | https://link.coupang.com/a/jvm6Ev6CAe |
 | 57편 | 추천 | 위너스 타임랙 환풍기용 10분, 1개 | 7,800원 | https://link.coupang.com/a/jvnftZR0ea |
 | 56편 | 1위 | 마하 온도조절 미니 컵워머 화이트, M308 | 8,910원 | https://link.coupang.com/a/jvkOEQV40G |
 | 56편 | 2위 | 대용량 316 스텐 보온 주전자 보온 티포트, 블랙, 1L | 11,900원 | https://link.coupang.com/a/jvkNryPylE |
