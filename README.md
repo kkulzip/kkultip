@@ -11,9 +11,12 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (139종, 2026-12-20 15:30 기준)
+## 수록 상품 (142종, 2026-12-20 20:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 62편 | 1위 | 극세사 샤워가운 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EA%B7%B9%EC%84%B8%EC%82%AC%20%EC%83%A4%EC%9B%8C%EA%B0%80%EC%9A%B4 |
+| 62편 | 2위 | 물기 안 남는 욕실화 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%9A%95%EC%8B%A4%ED%99%94 |
+| 62편 | 3위 | 홈플래닛 욕실 걸이식 온풍기, NDQ2561 | 31,990원 | https://link.coupang.com/a/jvoCXjFbVI |
 | 61편 | 1위 | K2 Safety 맥스 방한 귀마개 2개 귀도리 | 13,900원 | https://link.coupang.com/a/jvn0q6HwJw |
 | 61편 | 2위 | 비바스탠다드 털안감 경량 방한 패딩 머플러 | 11,900원 | https://link.coupang.com/a/jvnYmqMx3c |
 | 61편 | 3위 | MU랑 겨울 방한 넥워머 목토시 4P | 9,900원 | https://link.coupang.com/a/jvnWPW9Yho |
