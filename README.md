@@ -11,9 +11,10 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (135종, 2026-12-19 20:30 기준)
+## 수록 상품 (136종, 2026-12-20 13:00 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 60편 | 추천 | 일본 슈즈 신발 트레이, 2개 | 9,800원 | https://link.coupang.com/a/jvozkA7Sgu |
 | 59편 | 1위 | 타포 미니 스마트 Wi-Fi 플러그, 72mm, 1개 | 13,400원 | https://link.coupang.com/a/jvm9JdsG5Y |
 | 59편 | 2위 | 엠비에프 24시간 절전형 타이머 콘센트 스위치 1구 MBF-TSW24A | 7,830원 | https://link.coupang.com/a/jvna5G393s |
 | 59편 | 3위 | 써지오 개별 멀티탭 3구 DH-2039-RT + 안전커버 | 8,700원 | https://link.coupang.com/a/jvncmZGd2W |
