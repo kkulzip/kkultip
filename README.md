@@ -11,9 +11,12 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (143종, 2026-12-21 13:00 기준)
+## 수록 상품 (146종, 2026-12-21 15:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 64편 | 1위 | 계량스푼 세트 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EA%B3%84%EB%9F%89%EC%8A%A4%ED%91%BC%20%EC%84%B8%ED%8A%B8 |
+| 64편 | 2위 | 스테인리스 집게 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%8A%A4%ED%85%8C%EC%9D%B8%EB%A6%AC%EC%8A%A4%20%EC%A7%91%EA%B2%8C |
+| 64편 | 3위 | 실리콘 주걱 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%8B%A4%EB%A6%AC%EC%BD%98%20%EC%A3%BC%EA%B1%B1 |
 | 63편 | 추천 | 욕실 배수구 거름망 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%9A%95%EC%8B%A4%20%EB%B0%B0%EC%88%98%EA%B5%AC%20%EA%B1%B0%EB%A6%84%EB%A7%9D |
 | 62편 | 1위 | 극세사 샤워가운 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EA%B7%B9%EC%84%B8%EC%82%AC%20%EC%83%A4%EC%9B%8C%EA%B0%80%EC%9A%B4 |
 | 62편 | 2위 | 물기 안 남는 욕실화 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%9A%95%EC%8B%A4%ED%99%94 |
