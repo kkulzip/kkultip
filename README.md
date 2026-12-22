@@ -11,9 +11,12 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (150종, 2026-12-22 13:00 기준)
+## 수록 상품 (153종, 2026-12-22 15:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 67편 | 1위 | 거울 물때 제거 클리너 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EA%B1%B0%EC%9A%B8%20%EB%AC%BC%EB%96%84%20%EC%A0%9C%EA%B1%B0%EC%A0%9C |
+| 67편 | 2위 | 세면대 전용 세정제 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%84%B8%EB%A9%B4%EB%8C%80%20%EC%84%B8%EC%A0%95%EC%A0%9C |
+| 67편 | 3위 | 물기 스퀴지 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EB%AC%BC%EA%B8%B0%20%EC%8A%A4%ED%80%B4%EC%A7%80 |
 | 66편 | 추천 | 구연산(세척용) | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EA%B5%AC%EC%97%B0%EC%82%B0%20%EC%84%B8%EC%B2%99%EC%9A%A9 |
 | 65편 | 1위 | 소파 밑까지 들어가는 로봇청소기 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%86%8C%ED%8C%8C%20%EB%B0%91%20%EB%A1%9C%EB%B4%87%EC%B2%AD%EC%86%8C%EA%B8%B0 |
 | 65편 | 2위 | 먼지 청소봉 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EB%A8%BC%EC%A7%80%20%EC%B2%AD%EC%86%8C%EB%B4%89 |
