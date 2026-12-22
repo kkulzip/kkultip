@@ -11,9 +11,10 @@
 - Pickle의 GitHub 연결에는 Pages 설정 변경 권한이 없어서 API로는 켤 수 없었습니다. 설정을 바꾸지 않는 한 **`main`에만 푸시하면 사이트에 반영되지 않습니다.**
 - 수정 후 배포: `git add -A && git commit -m "..." && git push origin main && git push origin main:gh-pages`
 
-## 수록 상품 (149종, 2026-12-21 20:30 기준)
+## 수록 상품 (150종, 2026-12-22 13:00 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 66편 | 추천 | 구연산(세척용) | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EA%B5%AC%EC%97%B0%EC%82%B0%20%EC%84%B8%EC%B2%99%EC%9A%A9 |
 | 65편 | 1위 | 소파 밑까지 들어가는 로봇청소기 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%86%8C%ED%8C%8C%20%EB%B0%91%20%EB%A1%9C%EB%B4%87%EC%B2%AD%EC%86%8C%EA%B8%B0 |
 | 65편 | 2위 | 먼지 청소봉 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EB%A8%BC%EC%A7%80%20%EC%B2%AD%EC%86%8C%EB%B4%89 |
 | 65편 | 3위 | 틈새 브러시 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%ED%8B%88%EC%83%88%20%EC%B2%AD%EC%86%8C%20%EB%B8%8C%EB%9F%AC%EC%8B%9C |
