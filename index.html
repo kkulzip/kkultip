@@ -265,8 +265,9 @@
     text-decoration:none;color:var(--ink);box-shadow:0 4px 14px rgba(232,82,45,.10)
   }
   .dcard:active{transform:scale(.98)}
+  .dcard-top{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
   .d-rank{
-    position:absolute;top:10px;left:10px;z-index:1;background:var(--coral-deep);color:#fff;
+    display:inline-flex;align-items:center;background:var(--coral-deep);color:#fff;
     font-size:11px;font-weight:800;padding:3px 7px;border-radius:7px
   }
   .d-thumb{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px;background:#F8EFE7;margin-bottom:2px}
@@ -299,6 +300,11 @@
   .f-badge.f-new{background:#FFE6E0;color:#C23A1C}
   .f-time{margin-left:auto;font-size:11px;color:#A08C7E}
   .fcard .d-title{font-size:15px}
+  .fcard .d-price-box{
+    display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-top:8px;padding:8px 10px;border-radius:10px
+  }
+  .fcard .d-origin{display:inline;font-size:12px}
+  .fcard .d-price{display:inline;font-size:17px}
   .fcard-price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-top:8px}
   .fcard-price .d-origin{display:inline;font-size:12px}
   .fcard-price .d-price{display:inline;font-size:17px}
@@ -2818,7 +2824,6 @@
   function buildTopCard(d, rank){
     var info = PLATFORM[normPlatform(d.platform)];
     var card = cardWrap(safeUrl(d.url), 'dcard');
-    card.appendChild(el('span', 'd-rank', rank + '위'));
     var img = safeUrl(d.image);
     if (img) {
       var im = document.createElement('img');
@@ -2826,7 +2831,10 @@
       im.addEventListener('error', function(){ im.style.display = 'none'; });
       card.appendChild(im);
     }
-    card.appendChild(el('span', 'd-pf ' + info.cls, info.short));
+    var head = el('div', 'dcard-top');
+    head.appendChild(el('span', 'd-rank', rank + '위'));
+    head.appendChild(el('span', 'd-pf ' + info.cls, info.short));
+    card.appendChild(head);
     card.appendChild(el('h3', 'd-title', d.title || '상품'));
     var off = discountOf(d);
     if (off > 0) card.appendChild(el('span', 'd-off', '실제 -' + off + '%'));
