@@ -71,11 +71,14 @@
   .tagline{margin:10px 0 0;font-size:14px;color:var(--ink-soft);line-height:1.6}
 
   /* how to */
-  .steps{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:18px 0 4px}
-  .step{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 13px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-size:12.5px;font-weight:600;color:var(--ink)}
-  .step b{color:var(--accent-deep);font-weight:800}
-  .step-arrow{display:flex;align-items:center;color:var(--ink-soft);font-size:12px;opacity:.7}
-  @media (max-width:400px){ .step-arrow{display:none} }
+  .steps{
+    display:block;margin:20px auto 0;max-width:420px;padding:11px 14px;border-radius:16px;
+    background:var(--chip-bg);border:1px solid var(--line);
+    font-size:12.5px;font-weight:600;color:var(--ink);line-height:1.9;
+  }
+  .steps .st{display:inline-block;white-space:nowrap}
+  .steps b{color:var(--accent-deep);font-weight:800}
+  .steps .arr{color:var(--ink-soft);opacity:.65;margin:0 4px}
 
   /* cards */
   .list{display:flex;flex-direction:column;gap:18px;margin-top:22px}
@@ -138,13 +141,7 @@
     <h1>공짜 부업 프롬프트 모음<span class="zip">zip</span></h1>
     <p class="tagline">AI 비서에게 복사해서 바로 붙여 넣어 쓰세요 · 추천인 없음</p>
 
-    <div class="steps" aria-label="사용법">
-      <span class="step"><b>①</b> [대괄호] 내 정보로 바꾸기</span>
-      <span class="step-arrow" aria-hidden="true">→</span>
-      <span class="step"><b>②</b> 복사</span>
-      <span class="step-arrow" aria-hidden="true">→</span>
-      <span class="step"><b>③</b> AI에게 붙여넣기</span>
-    </div>
+    <p class="steps" aria-label="사용법"><span class="st"><b>①</b> [대괄호] 내 정보로 바꾸기</span><span class="arr" aria-hidden="true">→</span><span class="st"><b>②</b> 복사</span><span class="arr" aria-hidden="true">→</span><span class="st"><b>③</b> AI에게 붙여넣기</span></p>
   </header>
 
   <main class="list">
