@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>공짜 부업 프롬프트 모음zip · 생활꿀템zip</title>
+<meta name="description" content="기프티콘·포인트·체험단 공짜 부업 프롬프트 3종. AI 비서에게 복사해서 바로 붙여 넣어 쓰세요. 추천인·초대 코드 없이 기본 공식 주소만 담았습니다.">
+<meta name="theme-color" content="#FAF6F0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1E1A17" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="공짜 부업 프롬프트 모음zip">
+<meta property="og:description" content="AI 비서에게 복사해서 바로 붙여 넣어 쓰세요 · 추천인 없음">
+<meta property="og:url" content="https://kkulzip.github.io/kkultip/prompts.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FAF6F0'/%3E%3Ctext x='50%25' y='54%25' font-size='36' text-anchor='middle' dominant-baseline='middle'%3E%F0%9F%93%9D%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root{
+    --bg:#FAF6F0;
+    --bg-soft:#F3EBE1;
+    --card:#FFFFFF;
+    --ink:#3B2B22;
+    --ink-soft:#7A6455;
+    --line:#EDE2D6;
+    --accent:#D9774A;
+    --accent-deep:#B65A30;
+    --accent-soft:#FCEEE4;
+    --chip-bg:#FFFDF9;
+    --code-bg:#FBF7F1;
+    --ok:#2E7D52;
+    --ok-bg:#E7F4EC;
+    --shadow:0 6px 20px rgba(116,79,52,.08);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#1E1A17;
+      --bg-soft:#28231F;
+      --card:#28231F;
+      --ink:#F3EAE1;
+      --ink-soft:#B9A99B;
+      --line:#3B322B;
+      --accent:#F0A06E;
+      --accent-deep:#F5B58B;
+      --accent-soft:#3A2C23;
+      --chip-bg:#2D2722;
+      --code-bg:#221D19;
+      --ok:#8CD9A9;
+      --ok-bg:#213A2C;
+      --shadow:0 6px 20px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    line-height:1.55;
+    letter-spacing:-.01em;
+    word-break:keep-all;
+    transition:background .2s,color .2s;
+  }
+  .wrap{max-width:520px;margin:0 auto;padding:0 16px 44px}
+
+  /* header */
+  header{padding:30px 0 8px;text-align:center}
+  .eyebrow{display:inline-block;margin:0 0 10px;padding:5px 12px;border-radius:999px;background:var(--accent-soft);color:var(--accent-deep);font-size:12px;font-weight:700;letter-spacing:.02em}
+  h1{margin:0;font-size:26px;font-weight:800;letter-spacing:-.03em;line-height:1.3}
+  h1 .zip{color:var(--accent)}
+  .tagline{margin:10px 0 0;font-size:14px;color:var(--ink-soft);line-height:1.6}
+
+  /* how to */
+  .steps{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:18px 0 4px}
+  .step{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 13px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-size:12.5px;font-weight:600;color:var(--ink)}
+  .step b{color:var(--accent-deep);font-weight:800}
+  .step-arrow{display:flex;align-items:center;color:var(--ink-soft);font-size:12px;opacity:.7}
+  @media (max-width:400px){ .step-arrow{display:none} }
+
+  /* cards */
+  .list{display:flex;flex-direction:column;gap:18px;margin-top:22px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 16px 16px;box-shadow:var(--shadow)}
+  .card-head{display:flex;align-items:flex-start;gap:10px}
+  .num{flex:0 0 auto;width:30px;height:30px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:var(--accent-soft);color:var(--accent-deep);font-size:14px;font-weight:800;margin-top:1px}
+  .card-title{margin:0;font-size:17px;font-weight:800;letter-spacing:-.02em;line-height:1.4}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
+  .tag{display:inline-block;padding:3px 9px;border-radius:999px;font-size:11.5px;font-weight:700;background:var(--bg-soft);color:var(--ink-soft);line-height:1.5}
+  .tag.good{background:var(--accent-soft);color:var(--accent-deep)}
+  .codebox{
+    margin:14px 0 0;padding:14px 13px;border-radius:14px;background:var(--code-bg);
+    border:1px solid var(--line);color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    font-size:13.5px;line-height:1.72;white-space:pre-wrap;word-break:break-word;letter-spacing:-.005em;
+    -webkit-user-select:text;user-select:text;overflow-wrap:anywhere;
+  }
+  .codebox a{color:var(--accent-deep);text-decoration:underline;text-underline-offset:2px}
+  .copy-btn{
+    display:flex;align-items:center;justify-content:center;gap:6px;
+    width:100%;min-height:46px;margin-top:12px;padding:0 16px;border-radius:13px;
+    border:1px solid var(--line);background:var(--chip-bg);color:var(--ink);
+    font-family:inherit;font-size:14.5px;font-weight:800;letter-spacing:-.01em;cursor:pointer;
+    transition:transform .08s,background .15s,border-color .15s,color .15s;
+  }
+  .copy-btn:active{transform:scale(.985)}
+  .copy-btn .ico{font-size:15px;line-height:1}
+  .copy-btn.done{background:var(--ok-bg);border-color:transparent;color:var(--ok)}
+
+  /* footer */
+  .foot{margin-top:26px;text-align:center}
+  .all-btn{
+    display:flex;width:100%;align-items:center;justify-content:center;gap:8px;
+    min-height:54px;padding:0 20px;border:0;border-radius:16px;cursor:pointer;
+    background:var(--accent);color:#FFFFFF;font-family:inherit;font-size:16px;font-weight:800;letter-spacing:-.01em;
+    box-shadow:0 8px 20px rgba(217,119,74,.28);transition:transform .08s,background .15s;
+  }
+  .all-btn:active{transform:scale(.985)}
+  .all-btn.done{background:var(--ok)}
+  .note{margin:12px 0 0;font-size:12.5px;color:var(--ink-soft);line-height:1.6}
+  .back{
+    display:inline-flex;align-items:center;gap:6px;margin-top:22px;min-height:44px;padding:0 18px;
+    border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);
+    text-decoration:none;font-size:13.5px;font-weight:700;box-shadow:var(--shadow);
+  }
+  .back:active{transform:scale(.985)}
+  .brand{margin:22px 0 0;font-size:12px;color:var(--ink-soft)}
+  .brand b{color:var(--accent-deep);font-weight:800}
+
+  /* toast for screen readers / fallback */
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  @media (prefers-reduced-motion:reduce){*{transition:none !important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <p class="eyebrow">생활꿀템zip · 무료 배포</p>
+    <h1>공짜 부업 프롬프트 모음<span class="zip">zip</span></h1>
+    <p class="tagline">AI 비서에게 복사해서 바로 붙여 넣어 쓰세요 · 추천인 없음</p>
+
+    <div class="steps" aria-label="사용법">
+      <span class="step"><b>①</b> [대괄호] 내 정보로 바꾸기</span>
+      <span class="step-arrow" aria-hidden="true">→</span>
+      <span class="step"><b>②</b> 복사</span>
+      <span class="step-arrow" aria-hidden="true">→</span>
+      <span class="step"><b>③</b> AI에게 붙여넣기</span>
+    </div>
+  </header>
+
+  <main class="list">
+
+    <article class="card" data-prompt="1">
+      <div class="card-head">
+        <span class="num" aria-hidden="true">1</span>
+        <div>
+          <h2 class="card-title">🎁 기프티콘·포인트·체험단 공짜 부업 세팅</h2>
+          <div class="tags">
+            <span class="tag good">추천인 없음</span>
+            <span class="tag">무료만</span>
+            <span class="tag">공식 주소만</span>
+          </div>
+        </div>
+      </div>
+<pre class="codebox" id="p1">기프티콘·포인트·체험단으로 공짜 부업을 세팅해 줘.
+- 내 채널: [블로그 주소] / [인스타그램 아이디]
+- 활동 지역: [사는 지역], 방문형은 가까운 곳만
+- 먼저 아래 공식 사이트에서 가입해 줘: 야미페이 https://yummypay.co.kr / 샵백 https://www.shopback.co.kr / 나우앤서베이 https://www.nownsurvey.com / 오늘의집 https://ohou.se
+- 조건: 무료 제공만, 추가 비용 있는 건 제외
+- 매일 새 캠페인·이벤트를 찾아 조건 맞는 것만 신청·응모하고 결과를 표로 보고해 줘.</pre>
+      <button class="copy-btn" type="button" data-target="p1">
+        <span class="ico" aria-hidden="true">📋</span><span class="label">복사하기</span>
+      </button>
+    </article>
+
+    <article class="card" data-prompt="2">
+      <div class="card-head">
+        <span class="num" aria-hidden="true">2</span>
+        <div>
+          <h2 class="card-title">🏛️ 공공기관·지자체 무료 퀴즈·설문 이벤트</h2>
+          <div class="tags">
+            <span class="tag good">공식 공지</span>
+            <span class="tag">마감 전만</span>
+            <span class="tag">추천인 없음</span>
+          </div>
+        </div>
+      </div>
+<pre class="codebox" id="p2">공공기관·지자체의 무료 퀴즈·설문 이벤트를 매일 찾아 응모해 줘.
+- 공식 공지 링크만 사용하고, 마감 전인 것만
+- 퀴즈 정답은 공식 공지·힌트 페이지에서 확인해. 추측 금지
+- 지역·연령 제한이 있거나 앱 설치가 부담스러운 건 제외
+- 응모한 내역은 날짜·기관·경품·발표일로 정리해 줘.</pre>
+      <button class="copy-btn" type="button" data-target="p2">
+        <span class="ico" aria-hidden="true">📋</span><span class="label">복사하기</span>
+      </button>
+    </article>
+
+    <article class="card" data-prompt="3">
+      <div class="card-head">
+        <span class="num" aria-hidden="true">3</span>
+        <div>
+          <h2 class="card-title">📦 체험단 플랫폼 4곳 매일 탐색</h2>
+          <div class="tags">
+            <span class="tag good">추천인 없음</span>
+            <span class="tag">무료만</span>
+            <span class="tag">배송형 우선</span>
+          </div>
+        </div>
+      </div>
+<pre class="codebox" id="p3">체험단 플랫폼(레뷰·리뷰노트·강남맛집·디너의여왕)을 매일 훑어 줘.
+- 배송형 우선, 방문형은 [활동 지역] 근처만
+- 품목: 식품·생활용품·패션·가전 전부 가능
+- 무료 제공만, 원고료·배송비 등 추가 비용 있는 건 제외
+- 신청 전에 목록과 제출 정보를 먼저 확인받고, 선정되면 발표일·후기 마감일을 챙겨 줘.</pre>
+      <button class="copy-btn" type="button" data-target="p3">
+        <span class="ico" aria-hidden="true">📋</span><span class="label">복사하기</span>
+      </button>
+    </article>
+
+  </main>
+
+  <footer class="foot">
+    <button class="all-btn" type="button" id="copyAll">
+      <span class="ico" aria-hidden="true">📋</span><span class="label">3개 한 번에 복사</span>
+    </button>
+    <p class="note">추천인·초대 코드 없이 기본 공식 주소만 담았습니다.</p>
+    <a class="back" href="https://kkulzip.github.io/kkultip/">생활꿀템zip 모음 사이트로 이동 →</a>
+    <p class="brand">© 2026 <b>생활꿀템zip</b></p>
+  </footer>
+
+  <span class="sr-only" role="status" aria-live="polite" id="live"></span>
+</div>
+
+<script>
+(function(){
+  var live = document.getElementById('live');
+  var allBtn = document.getElementById('copyAll');
+
+  function announce(msg){ if(live){ live.textContent = msg; } }
+
+  function fallbackCopy(text, onOk){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '-9999px';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.focus();
+    ta.select();
+    ta.setSelectionRange(0, text.length);
+    var ok = false;
+    try{ ok = document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+    if(ok){ onOk(); } else { announce('복사에 실패했어요. 코드를 길게 눌러 직접 복사해 주세요.'); alert('복사에 실패했어요. 코드를 길게 눌러 직접 복사해 주세요.'); }
+  }
+
+  function copyText(text, onOk){
+    if(navigator.clipboard && window.isSecureContext){
+      navigator.clipboard.writeText(text).then(onOk, function(){ fallbackCopy(text, onOk); });
+    } else {
+      fallbackCopy(text, onOk);
+    }
+  }
+
+  function feedback(btn, labelEl){
+    var orig = btn.getAttribute('data-orig') || labelEl.textContent;
+    btn.setAttribute('data-orig', orig);
+    labelEl.textContent = '복사됐어요!';
+    btn.classList.add('done');
+    announce('복사됐어요!');
+    clearTimeout(btn._t);
+    btn._t = setTimeout(function(){
+      labelEl.textContent = orig;
+      btn.classList.remove('done');
+    }, 1800);
+  }
+
+  var btns = Array.prototype.slice.call(document.querySelectorAll('.copy-btn'));
+  btns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var target = document.getElementById(btn.getAttribute('data-target'));
+      if(!target) return;
+      var text = target.textContent.replace(/\r\n/g, '\n').replace(/\s+$/, '');
+      copyText(text, function(){ feedback(btn, btn.querySelector('.label')); });
+    });
+  });
+
+  var boxes = Array.prototype.slice.call(document.querySelectorAll('.codebox')).map(function(el){
+    return el.textContent.replace(/\r\n/g, '\n').replace(/\s+$/, '');
+  });
+
+  allBtn.addEventListener('click', function(){
+    copyText(boxes.join('\n\n'), function(){ feedback(allBtn, allBtn.querySelector('.label')); });
+  });
+})();
+</script>
+</body>
+</html>
