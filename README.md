@@ -18,9 +18,12 @@
 - `deals.json`을 수정한 뒤에도 위와 같이 `main`·`gh-pages` 두 브랜치에 푸시해야 반영됩니다.
 - 참고: `index.html`의 `전체 꿀템` 탭 개수 뱃지와 “기존 N종 꿀템 모아 보기” 문구는 JS가 카드 수를 세어 자동 표시합니다. 새 편을 추가할 때 `전체 170` 칩과 README 표만 갱신하면 됩니다.
 
-## 수록 상품 (179종, 2026-12-26 13:00 기준)
+## 수록 상품 (182종, 2026-12-26 15:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 79편 | 1위 | 건조기 필터 청소 브러시 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EA%B1%B4%EC%A1%B0%EA%B8%B0+%ED%95%84%ED%84%B0+%EC%B2%AD%EC%86%8C+%EB%B8%8C%EB%9F%AC%EC%8B%9C |
+| 79편 | 2위 | 냉장고 뒤 먼지 브러시 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EB%83%89%EC%9E%A5%EA%B3%A0+%EB%92%A4+%EB%A8%BC%EC%A7%80+%EB%B8%8C%EB%9F%AC%EC%8B%9C |
+| 79편 | 3위 | 공기청정기 필터 청소 브러시 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EA%B3%B5%EA%B8%B0%EC%B2%AD%EC%A0%95%EA%B8%B0+%ED%95%84%ED%84%B0+%EC%B2%AD%EC%86%8C+%EB%B8%8C%EB%9F%AC%EC%8B%9C |
 | 78편 | 추천 | 현관문 열림 경보기 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%ED%98%84%EA%B4%80%EB%AC%B8+%EC%97%B4%EB%A6%BC+%EA%B2%BD%EB%B3%B4%EA%B8%B0 |
 | 77편 | 1위 | 저항 밴드 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%A0%80%ED%95%AD%20%EB%B0%B4%EB%93%9C |
 | 77편 | 2위 | 요가 매트 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%9A%94%EA%B0%80%20%EB%A7%A4%ED%8A%B8 |
