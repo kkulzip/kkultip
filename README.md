@@ -18,9 +18,12 @@
 - `deals.json`을 수정한 뒤에도 위와 같이 `main`·`gh-pages` 두 브랜치에 푸시해야 반영됩니다.
 - 참고: `index.html`의 `전체 꿀템` 탭 개수 뱃지와 “기존 N종 꿀템 모아 보기” 문구는 JS가 카드 수를 세어 자동 표시합니다. 새 편을 추가할 때 `전체 170` 칩과 README 표만 갱신하면 됩니다.
 
-## 수록 상품 (186종, 2026-12-27 13:00 기준)
+## 수록 상품 (189종, 2026-12-27 15:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 82편 | 1위 | 대형 선물 포장지 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EB%8C%80%ED%98%95+%EC%84%A0%EB%AC%BC+%ED%8F%AC%EC%9E%A5%EC%A7%80 |
+| 82편 | 2위 | 리본 테이프 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EB%A6%AC%EB%B3%B8+%ED%85%8C%EC%9D%B4%ED%94%84 |
+| 82편 | 3위 | 포장용 양면 테이프 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%ED%8F%AC%EC%9E%A5%EC%9A%A9+%EC%96%91%EB%A9%B4+%ED%85%8C%EC%9D%B4%ED%94%84 |
 | 81편 | 추천 | 미니 목 안마기 (온열) | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EB%AF%B8%EB%8B%88+%EB%AA%A9+%EC%95%88%EB%A7%88%EA%B8%B0+%EC%98%A8%EC%97%B4 |
 | 80편 | 1위 | 눈금 표시 계량컵 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EB%88%88%EA%B8%88%20%ED%91%9C%EC%8B%9C%20%EA%B3%84%EB%9F%89%EC%BB%B5 |
 | 80편 | 2위 | 디지털 주방 저울 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EB%94%94%EC%A7%80%ED%84%B8%20%EC%A3%BC%EB%B0%A9%20%EC%A0%80%EC%9A%B8 |
