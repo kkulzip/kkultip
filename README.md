@@ -18,9 +18,10 @@
 - `deals.json`을 수정한 뒤에도 위와 같이 `main`·`gh-pages` 두 브랜치에 푸시해야 반영됩니다.
 - 참고: `index.html`의 `전체 꿀템` 탭 개수 뱃지와 “기존 N종 꿀템 모아 보기” 문구는 JS가 카드 수를 세어 자동 표시합니다. 새 편을 추가할 때 `전체 170` 칩과 README 표만 갱신하면 됩니다.
 
-## 수록 상품 (192종, 2026-12-27 20:30 기준)
+## 수록 상품 (193종, 2026-12-28 13:00 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 84편 | 추천 | 전기 손난로 (보조배터리 겸용·온도 표시형) | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%A0%84%EA%B8%B0+%EC%86%90%EB%82%9C%EB%A1%9C+%EB%B3%B4%EC%A1%B0%EB%B0%B0%ED%84%B0%EB%A6%AC |
 | 83편 | 1위 | 책상용 멀티 거치대 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%B1%85%EC%83%81%EC%9A%A9+%EB%A9%80%ED%8B%B0+%EA%B1%B0%EC%B9%98%EB%8C%80 |
 | 83편 | 2위 | 케이블 정리 클립 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%BC%80%EC%9D%B4%EB%B8%94+%EC%A0%95%EB%A6%AC+%ED%81%B4%EB%A6%BD |
 | 83편 | 3위 | 모니터 받침대 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EB%AA%A8%EB%8B%88%ED%84%B0+%EB%B0%9B%EC%B9%A8%EB%8C%80 |
