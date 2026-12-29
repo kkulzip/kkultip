@@ -18,9 +18,12 @@
 - `deals.json`을 수정한 뒤에도 위와 같이 `main`·`gh-pages` 두 브랜치에 푸시해야 반영됩니다.
 - 참고: `index.html`의 `전체 꿀템` 탭 개수 뱃지와 “기존 N종 꿀템 모아 보기” 문구는 JS가 카드 수를 세어 자동 표시합니다. 새 편을 추가할 때 `전체 170` 칩과 README 표만 갱신하면 됩니다.
 
-## 수록 상품 (200종, 2026-12-29 13:00 기준)
+## 수록 상품 (203종, 2026-12-29 15:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 88편 | 1위 | 김서림 방지 클리너 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EA%B9%80%EC%84%9C%EB%A6%BC+%EB%B0%A9%EC%A7%80+%ED%81%B4%EB%A6%AC%EB%84%88 |
+| 88편 | 2위 | 겨울용 워셔액 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EA%B2%A8%EC%9A%B8%EC%9A%A9+%EC%9B%8C%EC%85%94%EC%95%A1 |
+| 88편 | 3위 | 성에 제거 스크레이퍼 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%84%B1%EC%97%90+%EC%A0%9C%EA%B1%B0+%EC%8A%A4%ED%81%AC%EB%A0%88%EC%9D%B4%ED%8D%BC |
 | 87편 | 추천 | 극세사 밀대 청소기 (패드 2장 포함) | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EA%B7%B9%EC%84%B8%EC%82%AC+%EB%B0%80%EB%8C%80+%EC%B2%AD%EC%86%8C%EA%B8%B0 |
 | 86편 | 1위 | 순환팬 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EB%AF%B8%EB%8B%88+%EC%84%9C%ED%81%98%EB%A0%88%EC%9D%B4%ED%84%B0+%EC%88%9C%ED%99%98%ED%8C%AC |
 | 86편 | 2위 | 미니 제습기 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%9B%90%EB%A3%B8+%EB%AF%B8%EB%8B%88+%EC%A0%9C%EC%8A%B5%EA%B8%B0 |
