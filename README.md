@@ -18,9 +18,12 @@
 - `deals.json`을 수정한 뒤에도 위와 같이 `main`·`gh-pages` 두 브랜치에 푸시해야 반영됩니다.
 - 참고: `index.html`의 `전체 꿀템` 탭 개수 뱃지와 “기존 N종 꿀템 모아 보기” 문구는 JS가 카드 수를 세어 자동 표시합니다. 새 편을 추가할 때 `전체 170` 칩과 README 표만 갱신하면 됩니다.
 
-## 수록 상품 (203종, 2026-12-29 15:30 기준)
+## 수록 상품 (206종, 2026-12-29 20:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 89편 | 1위 | 문 뒤 걸이 수납 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%9A%95%EC%8B%A4+%EB%AC%B8+%EB%92%A4+%EC%88%98%EB%82%A9 |
+| 89편 | 2위 | 샤워기 걸이 수납 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%83%A4%EC%9B%8C%EA%B8%B0+%EA%B1%B8%EC%9D%B4+%EC%88%98%EB%82%A9 |
+| 89편 | 3위 | 코너 선반 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%9A%95%EC%8B%A4+%EC%BD%94%EB%84%88+%EC%84%A0%EB%B0%98 |
 | 88편 | 1위 | 김서림 방지 클리너 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EA%B9%80%EC%84%9C%EB%A6%BC+%EB%B0%A9%EC%A7%80+%ED%81%B4%EB%A6%AC%EB%84%88 |
 | 88편 | 2위 | 겨울용 워셔액 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EA%B2%A8%EC%9A%B8%EC%9A%A9+%EC%9B%8C%EC%85%94%EC%95%A1 |
 | 88편 | 3위 | 성에 제거 스크레이퍼 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%84%B1%EC%97%90+%EC%A0%9C%EA%B1%B0+%EC%8A%A4%ED%81%AC%EB%A0%88%EC%9D%B4%ED%8D%BC |
