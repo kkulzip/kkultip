@@ -18,9 +18,10 @@
 - `deals.json`을 수정한 뒤에도 위와 같이 `main`·`gh-pages` 두 브랜치에 푸시해야 반영됩니다.
 - 참고: `index.html`의 `전체 꿀템` 탭 개수 뱃지와 “기존 N종 꿀템 모아 보기” 문구는 JS가 카드 수를 세어 자동 표시합니다. 새 편을 추가할 때 `전체 170` 칩과 README 표만 갱신하면 됩니다.
 
-## 수록 상품 (199종, 2026-12-28 20:30 기준)
+## 수록 상품 (200종, 2026-12-29 13:00 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 87편 | 추천 | 극세사 밀대 청소기 (패드 2장 포함) | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EA%B7%B9%EC%84%B8%EC%82%AC+%EB%B0%80%EB%8C%80+%EC%B2%AD%EC%86%8C%EA%B8%B0 |
 | 86편 | 1위 | 순환팬 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EB%AF%B8%EB%8B%88+%EC%84%9C%ED%81%98%EB%A0%88%EC%9D%B4%ED%84%B0+%EC%88%9C%ED%99%98%ED%8C%AC |
 | 86편 | 2위 | 미니 제습기 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%9B%90%EB%A3%B8+%EB%AF%B8%EB%8B%88+%EC%A0%9C%EC%8A%B5%EA%B8%B0 |
 | 86편 | 3위 | 접이식 대형 건조대 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%A0%91%EC%9D%B4%EC%8B%9D+%EB%8C%80%ED%98%95+%EB%B9%A8%EB%9E%98+%EA%B1%B4%EC%A1%B0%EB%8C%80 |
