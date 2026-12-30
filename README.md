@@ -18,9 +18,12 @@
 - `deals.json`을 수정한 뒤에도 위와 같이 `main`·`gh-pages` 두 브랜치에 푸시해야 반영됩니다.
 - 참고: `index.html`의 `전체 꿀템` 탭 개수 뱃지와 “기존 N종 꿀템 모아 보기” 문구는 JS가 카드 수를 세어 자동 표시합니다. 새 편을 추가할 때 `전체 170` 칩과 README 표만 갱신하면 됩니다.
 
-## 수록 상품 (211종, 2026-12-30 15:30 기준)
+## 수록 상품 (214종, 2026-12-30 20:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 92편 | 1위 | 세탁조 청소 브러시 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%84%B8%ED%83%81%EC%A1%B0+%EC%B2%AD%EC%86%8C+%EB%B8%8C%EB%9F%AC%EC%8B%9C |
+| 92편 | 2위 | 세탁기 고무패킹 클리너 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%84%B8%ED%83%81%EA%B8%B0+%EA%B3%A0%EB%AC%B4%ED%8C%A8%ED%82%B9+%ED%81%B4%EB%A6%AC%EB%84%88 |
+| 92편 | 3위 | 세탁조 클리너 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%84%B8%ED%83%81%EC%A1%B0+%ED%81%B4%EB%A6%AC%EB%84%88 |
 | 91편 | 1위 | 고보습 립밤 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EA%B3%A0%EB%B3%B4%EC%8A%B5+%EB%A6%BD%EB%B0%A4 |
 | 91편 | 2위 | 립 슬리핑 마스크 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EB%A6%BD+%EC%8A%AC%EB%A6%AC%ED%95%91+%EB%A7%88%EC%8A%A4%ED%81%AC |
 | 91편 | 3위 | 립 스크럽 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EB%A6%BD+%EC%8A%A4%ED%81%AC%EB%9F%BD |
