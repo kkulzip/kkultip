@@ -18,9 +18,11 @@
 - `deals.json`을 수정한 뒤에도 위와 같이 `main`·`gh-pages` 두 브랜치에 푸시해야 반영됩니다.
 - 참고: `index.html`의 `전체 꿀템` 탭 개수 뱃지와 “기존 N종 꿀템 모아 보기” 문구는 JS가 카드 수를 세어 자동 표시합니다. 새 편을 추가할 때 `전체 170` 칩과 README 표만 갱신하면 됩니다.
 
-## 수록 상품 (206종, 2026-12-29 20:30 기준)
+## 수록 상품 (208종, 2026-12-30 13:00 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 90편 | 1위 | 창문 단열 필름(뽁뽁이) | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%B0%BD%EB%AC%B8+%EB%8B%A8%EC%97%B4%ED%95%84%EB%A6%84 |
+| 90편 | 2위 | 창틀 문풍지 테이프 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%B0%BD%ED%8B%80+%EB%AC%B8%ED%92%8D%EC%A7%80+%ED%85%8C%EC%9D%B4%ED%94%84 |
 | 89편 | 1위 | 문 뒤 걸이 수납 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%9A%95%EC%8B%A4+%EB%AC%B8+%EB%92%A4+%EC%88%98%EB%82%A9 |
 | 89편 | 2위 | 샤워기 걸이 수납 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%83%A4%EC%9B%8C%EA%B8%B0+%EA%B1%B8%EC%9D%B4+%EC%88%98%EB%82%A9 |
 | 89편 | 3위 | 코너 선반 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%9A%95%EC%8B%A4+%EC%BD%94%EB%84%88+%EC%84%A0%EB%B0%98 |
