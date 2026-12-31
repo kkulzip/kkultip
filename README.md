@@ -18,9 +18,12 @@
 - `deals.json`을 수정한 뒤에도 위와 같이 `main`·`gh-pages` 두 브랜치에 푸시해야 반영됩니다.
 - 참고: `index.html`의 `전체 꿀템` 탭 개수 뱃지와 “기존 N종 꿀템 모아 보기” 문구는 JS가 카드 수를 세어 자동 표시합니다. 새 편을 추가할 때 `전체 170` 칩과 README 표만 갱신하면 됩니다.
 
-## 수록 상품 (218종, 2026-12-31 15:30 기준)
+## 수록 상품 (221종, 2026-12-31 20:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 95편 | 1위 | 식단 측정 줄자 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%8B%9D%EB%8B%A8+%EC%B8%A1%EC%A0%95+%EC%A4%84%EC%9E%90 |
+| 95편 | 2위 | 체지방 측정계 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%B2%B4%EC%A7%80%EB%B0%A9+%EC%B8%A1%EC%A0%95%EA%B3%84 |
+| 95편 | 3위 | 디지털 체중계 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EB%94%94%EC%A7%80%ED%84%B8+%EC%B2%B4%EC%A4%91%EA%B3%84 |
 | 94편 | 1위 | 신발장 정리대 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%8B%A0%EB%B0%9C%EC%9E%A5+%EC%A0%95%EB%A6%AC%EB%8C%80 |
 | 94편 | 2위 | 현관 접이식 벤치 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%ED%98%84%EA%B4%80+%EC%A0%91%EC%9D%B4%EC%8B%9D+%EB%B2%A4%EC%B9%98 |
 | 94편 | 3위 | 우산 꽂이 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%9A%B0%EC%82%B0+%EA%BD%82%EC%9D%B4 |
