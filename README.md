@@ -18,9 +18,12 @@
 - `deals.json`을 수정한 뒤에도 위와 같이 `main`·`gh-pages` 두 브랜치에 푸시해야 반영됩니다.
 - 참고: `index.html`의 `전체 꿀템` 탭 개수 뱃지와 “기존 N종 꿀템 모아 보기” 문구는 JS가 카드 수를 세어 자동 표시합니다. 새 편을 추가할 때 `전체 170` 칩과 README 표만 갱신하면 됩니다.
 
-## 수록 상품 (221종, 2026-12-31 20:30 기준)
+## 수록 상품 (224종, 2027-01-01 13:00 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 96편 | 1위 | 가습기 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EA%B0%80%EC%8A%B5%EA%B8%B0 |
+| 96편 | 2위 | 정전기 방지 스프레이 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%A0%95%EC%A0%84%EA%B8%B0+%EB%B0%A9%EC%A7%80+%EC%8A%A4%ED%94%84%EB%A0%88%EC%9D%B4 |
+| 96편 | 3위 | 섬유유연제 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%84%AC%EC%9C%A0%EC%9C%A0%EC%97%B0%EC%A0%9C |
 | 95편 | 1위 | 식단 측정 줄자 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%8B%9D%EB%8B%A8+%EC%B8%A1%EC%A0%95+%EC%A4%84%EC%9E%90 |
 | 95편 | 2위 | 체지방 측정계 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%B2%B4%EC%A7%80%EB%B0%A9+%EC%B8%A1%EC%A0%95%EA%B3%84 |
 | 95편 | 3위 | 디지털 체중계 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EB%94%94%EC%A7%80%ED%84%B8+%EC%B2%B4%EC%A4%91%EA%B3%84 |
