@@ -18,9 +18,10 @@
 - `deals.json`을 수정한 뒤에도 위와 같이 `main`·`gh-pages` 두 브랜치에 푸시해야 반영됩니다.
 - 참고: `index.html`의 `전체 꿀템` 탭 개수 뱃지와 “기존 N종 꿀템 모아 보기” 문구는 JS가 카드 수를 세어 자동 표시합니다. 새 편을 추가할 때 `전체 170` 칩과 README 표만 갱신하면 됩니다.
 
-## 수록 상품 (225종, 2027-01-01 15:30 기준)
+## 수록 상품 (226종, 2027-01-01 20:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 98편 | 1위 | 다목적 키친 수세미 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EB%8B%A4%EB%AA%A9%EC%A0%81+%ED%82%A4%EC%B9%9C+%EC%88%98%EC%84%B8%EB%AF%B8 |
 | 97편 | 1위 | 가습기 세정제(구연산) | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?component=&q=%EA%B0%80%EC%8A%B5%EA%B8%B0+%EC%84%B8%EC%A0%95%EC%A0%9C+%EA%B5%AC%EC%97%B0%EC%82%B0 |
 | 96편 | 1위 | 가습기 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EA%B0%80%EC%8A%B5%EA%B8%B0 |
 | 96편 | 2위 | 정전기 방지 스프레이 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%A0%95%EC%A0%84%EA%B8%B0+%EB%B0%A9%EC%A7%80+%EC%8A%A4%ED%94%84%EB%A0%88%EC%9D%B4 |
