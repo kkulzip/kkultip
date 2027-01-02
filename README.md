@@ -18,9 +18,12 @@
 - `deals.json`을 수정한 뒤에도 위와 같이 `main`·`gh-pages` 두 브랜치에 푸시해야 반영됩니다.
 - 참고: `index.html`의 `전체 꿀템` 탭 개수 뱃지와 “기존 N종 꿀템 모아 보기” 문구는 JS가 카드 수를 세어 자동 표시합니다. 새 편을 추가할 때 `전체 170` 칩과 README 표만 갱신하면 됩니다.
 
-## 수록 상품 (229종, 2027-01-02 13:00 기준)
+## 수록 상품 (232종, 2027-01-02 15:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 100편 | 1위 | 고무 털제거 브러시 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EA%B3%A0%EB%AC%B4+%ED%84%B8%EC%A0%9C%EA%B1%B0+%EB%B8%8C%EB%9F%AC%EC%8B%9C |
+| 100편 | 2위 | 청소기 털제거 노즐 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%B2%AD%EC%86%8C%EA%B8%B0+%ED%84%B8%EC%A0%9C%EA%B1%B0+%EB%85%B8%EC%A6%90 |
+| 100편 | 3위 | 점착 돌돌이 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%A0%90%EC%B0%A9+%EB%8F%8C%EB%8F%8C%EC%9D%B4 |
 | 99편 | 1위 | 타이머 전기요 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%ED%83%80%EC%9D%B4%EB%A8%B8+%EC%A0%84%EA%B8%B0%EC%9A%94 |
 | 99편 | 2위 | 온수매트 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%98%A8%EC%88%98%EB%A7%A4%ED%8A%B8 |
 | 99편 | 3위 | 극세사 담요 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EA%B7%B9%EC%84%B8%EC%82%AC+%EB%8B%B4%EC%9A%94 |
