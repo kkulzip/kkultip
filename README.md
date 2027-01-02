@@ -18,9 +18,10 @@
 - `deals.json`을 수정한 뒤에도 위와 같이 `main`·`gh-pages` 두 브랜치에 푸시해야 반영됩니다.
 - 참고: `index.html`의 `전체 꿀템` 탭 개수 뱃지와 “기존 N종 꿀템 모아 보기” 문구는 JS가 카드 수를 세어 자동 표시합니다. 새 편을 추가할 때 `전체 170` 칩과 README 표만 갱신하면 됩니다.
 
-## 수록 상품 (232종, 2027-01-02 15:30 기준)
+## 수록 상품 (233종, 2027-01-02 20:30 기준)
 | 편 | 순위 | 상품 | 참고 가격 (내부 기록용 · 사이트 표시 금지) | 쿠팡 링크 |
 |---|---|---|---|---|
+| 101편 | 1위 | 냉동용 지퍼백 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EB%83%89%EB%8F%99%EC%9A%A9%20%EC%A7%80%ED%8D%BC%EB%B0%B1 |
 | 100편 | 1위 | 고무 털제거 브러시 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EA%B3%A0%EB%AC%B4+%ED%84%B8%EC%A0%9C%EA%B1%B0+%EB%B8%8C%EB%9F%AC%EC%8B%9C |
 | 100편 | 2위 | 청소기 털제거 노즐 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%B2%AD%EC%86%8C%EA%B8%B0+%ED%84%B8%EC%A0%9C%EA%B1%B0+%EB%85%B8%EC%A6%90 |
 | 100편 | 3위 | 점착 돌돌이 | (미발급 · 임시 쿠팡 검색 링크) | https://www.coupang.com/np/search?q=%EC%A0%90%EC%B0%A9+%EB%8F%8C%EB%8F%8C%EC%9D%B4 |
